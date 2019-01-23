@@ -1,7 +1,4 @@
-
-# show
-
-```
+```ruby
     start do
       show
     end

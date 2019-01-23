@@ -1,6 +1,3 @@
-
-# El comando `teuton`
-
 ## Ejecutar un reto
 
 Para ejecutar una actividad lo haremos de cualquiera de las siguientes formas:

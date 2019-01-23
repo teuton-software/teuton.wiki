@@ -1,7 +1,4 @@
-
-# task
-
-```
+```ruby
     task "nombre_de_la_tarea" do
       ...
     end

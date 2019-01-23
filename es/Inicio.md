@@ -1,5 +1,3 @@
-# TEUTON Software
-
 _(Antes se llamaba SysadminGame)_
 
 ```
@@ -10,7 +8,7 @@ TEUTON comprueba toneladas de objetivos en toneladas de máquinas.
 Es un DSL para escribir `Unidades de Prueba para todo`. Por ejemplo,
 sirve para comprobar si un grupo de máquinas satisface una lista de objetivos o requisitos.
 
-![logo](../logo.png)
+![logo](../images/logo.png)
 
 ---
 
@@ -42,7 +40,7 @@ Cada test/reto/actividad consiste de 2 ficheros. Echemos un vistazo al siguiente
 
 Para ejecutar el test/reto de ejemplo con [Teuton](./comando.md) haremos:
 
-`./teuton play docs/example/example-01.rb`
+`./teuton play docs/examples/example-01.rb`
 
 > **Resultados**
 > * Veremos un breve *informe en la pantalla*.

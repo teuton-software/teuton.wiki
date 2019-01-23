@@ -1,7 +1,4 @@
-
-# send
-
-```
+```ruby
     start do
       export
       send :copy_to => :host1

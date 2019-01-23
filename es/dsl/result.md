@@ -1,6 +1,3 @@
-
-# result
-
 * Después de ejecutar un comando con `goto`, en una máquina local o remota, se
 obtiene un resultado, que se guarda en `result`.
 * Podemos leer el contenido de `result` o modificarlo.
@@ -25,11 +22,11 @@ Funciones de transformación/filtrado:
 * `result.find!(VALUE)` o `result.grep!(VALUE)`, transforma el resultado,
 de modo que sólo quedan las líneas que contengan VALUE. VALUE puede ser:.
     * VALUE puede ser un texto. Por ejemplo, `"Hello"`, filtra el contenido con
-    las líneas que contengan dicho texto
+      las líneas que contengan dicho texto
     * VALUE puede ser una expresión regular. Por ejemplo: `/[H|h]ello]`, filtra el contenido
-    con todas las líneas que contengan "Hello" o "hello".
+      con todas las líneas que contengan "Hello" o "hello".
     * VALUE puede ser un array Por ejemplo: `["Hi","Hello"]`, filtra el contenido
-    con todas las líneas que contengan "Hi" o "Hello".
+      con todas las líneas que contengan "Hi" o "Hello".
 * `result.not_find!(VALUE)` o `result.grep_v!(VALUE)`, transforma el resultado,
 de modo que sólo quedan las líneas que no contengan VALUE. VALUE puede ser texto,
 una expersión regular o un array.

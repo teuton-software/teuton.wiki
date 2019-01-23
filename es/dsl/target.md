@@ -1,7 +1,4 @@
-
-# target
-
-```
+```ruby
     target "Escribe aquí la descripción del objetivo con tus propias palabras"
 ```
 

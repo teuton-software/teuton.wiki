@@ -1,6 +1,3 @@
-
-# Modos de uso
-
 Hay distintas formas de usar *Teuton*, o modos de uso.
 Pero cada modo hay dos tipos de nodos.
 Estas son:

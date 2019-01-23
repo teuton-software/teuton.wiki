@@ -1,6 +1,3 @@
-
-# Creando nuestro primer reto
-
 ¿Cómo crear nuestro propio reto en tres pasos?
 
 ---
@@ -23,7 +20,7 @@ Este comando nos crea:
 Segundo, escribimos los objetivos usando las palabras del DSL:
 `target`, `goto` y `expect`. Veamos un ejemplo:
 
-```
+```ruby
 task "Crear el usuario gandalf" do
 
 	target "Existe el usuario <gandalf>"

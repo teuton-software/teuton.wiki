@@ -1,11 +1,8 @@
-
-# El comando `teuton`
-
 ## Check challenge
 
 To run an activity or challenge we could use one of this options:
 
-```
+```bash
 ./teuton docs/example/example-01.rb           # RECOMMENDED: Use this!
 
 ./teuton start docs/example/example-01.rb     # Long way
@@ -17,7 +14,7 @@ ruby teuton start docs/example/example-01.rb  # Windows long way
 
 ## Without params
 
-```
+```bash
 teuton> ./teuton
 Commands:
   teuton create PROJECTNAME              # Create files for a new project
@@ -34,7 +31,7 @@ teuton>
 
 ## Test challenge without run it
 
-```
+```bash
 ./teuton lab docs/examples/example-01.rb
 [INFO] ScriptPath => docs/examples/example-01.rb
 [INFO] ConfigPath => docs/examples/example-01.yaml

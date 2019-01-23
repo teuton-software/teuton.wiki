@@ -1,6 +1,3 @@
-
-# DSL key words
-
 To define and run our activity test we use the next DSL key words:
 
 ## Define instructions
@@ -24,7 +21,7 @@ running the tests over the machines. Example:
 
 * `start do ... end`
 
-```
+```ruby
     start do
       ...
     end

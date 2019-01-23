@@ -50,7 +50,7 @@ the params and hosts used by our script.
 
 > Let's see an example:
 >
-> ```
+> ```yaml
 > ---
 > :global:
 > :cases:

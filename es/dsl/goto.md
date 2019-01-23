@@ -1,7 +1,4 @@
-
-# goto
-
-```
+```ruby
     goto :host1, :exec => "id obiwan"
     goto :host1, :execute => "id david"
 ```

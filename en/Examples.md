@@ -1,7 +1,4 @@
 
-# Examples
-
-
 |Script   | Config file | Description |
 |-------- | ----------- |------------ |
 |[example-01.rb](../examples/example-01.rb) | [example-01.yaml](../examples/example-01.yaml) | Test if exist user <obiwan> into localhost |
