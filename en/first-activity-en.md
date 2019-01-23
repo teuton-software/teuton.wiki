@@ -1,3 +1,5 @@
+# Creating our first activity
+
 How to create our own challenge, in four steps:
 
 ---

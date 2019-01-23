@@ -1,5 +1,7 @@
-* Después de ejecutar un comando con `goto`, en una máquina local o remota, se
-obtiene un resultado, que se guarda en `result`.
+# result
+
+* * Después de ejecutar un comando con `goto`, en una máquina local o remota, se
+  obtiene un resultado, que se guarda en `result`.
 * Podemos leer el contenido de `result` o modificarlo.
 
 # Ejemplos
