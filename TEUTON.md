@@ -1,6 +1,4 @@
 
-# TEUTON Software
-
 _(SysadminGame was his older name)_
 
 ```
