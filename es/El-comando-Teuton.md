@@ -2,10 +2,10 @@
 
 Para ejecutar una actividad lo haremos de cualquiera de las siguientes formas:
 
-```
-./teuton docs/example/example-01.rb          # RECOMMENDED: Use this!
+```bash
+$ ./teuton docs/example/example-01.rb          # RECOMMENDED: Use this!
 
-./teuton play docs/example/example-01.rb     # Long way
+$ ./teuton play docs/example/example-01.rb     # Long way
 ruby teuton docs/example/example-01.rb       # Windows way
 ruby teuton play docs/example/example-01.rb  # Windows long way
 ```
@@ -14,8 +14,8 @@ ruby teuton play docs/example/example-01.rb  # Windows long way
 
 ## Sin parámetros
 
-```
-> ./teuton
+```bash
+$ ./teuton
 Commands:
   teuton create PATH/TO/DIR/PROJECTNAME  # Create files for a new project
   teuton help [COMMAND]                  # Describe available commands or one specific command
@@ -28,8 +28,8 @@ Commands:
 
 ## Comprobar un reto sin ejecutarlo
 
-```
-> ./teuton test docs/examples/example-01.rb
+```bash
+$ ./teuton test docs/examples/example-01.rb
 
 [INFO] ScriptPath => docs/examples/example-01.rb
 [INFO] ConfigPath => docs/examples/example-01.yaml
