@@ -1,6 +1,3 @@
-
-# Creating our first activity
-
 How to create our own challenge, in four steps:
 
 ---
@@ -23,7 +20,7 @@ This command will create:
 Second, write tests using the key words: `target`, `goto` and `expect`.
 Let's see an example:
 
-```
+```ruby
 task "task_name" do
 
 	target "Checking user david"
@@ -72,6 +69,6 @@ the params and hosts used by our script.
 
 ## STEP 4: run the script
 
-`/teuton check/foo/start.rb`
+`./teuton check/foo/start.rb`
 
 _That's all!_
