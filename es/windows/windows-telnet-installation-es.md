@@ -1,7 +1,7 @@
 
 # Configurar acceso remoto en Windows
 
-## 1. Windows7 con Servidor Telnet
+## 1. Windows 7 con Servidor Telnet
 
 ### 1.1 Instalación y configuración de Telnet
 
@@ -43,6 +43,7 @@ En Windows Server podemos instalar el servidor Telnet en agregar característica
 (Por ejemplo la máquina real) con `telnet IP-NODO-S`.
 
 > Enlaces de interés:
+>
 > * [Vídeo : Configurar un servicio de servidor telnet en Windows 7 con permisos a usuarios](https://www.youtube.com/watch?v=oLnf8MICrL4)
 
 ### 2.3 Configuración sólo para Directorio Activo

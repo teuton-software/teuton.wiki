@@ -1,6 +1,7 @@
-
-    Autor: Francisco Vargas Ruiz
-    Versión: v201711211859
+---
+author: Francisco Vargas Ruiz
+version: v201711211859
+---
 
 # Acceso remoto con SSH en Windows 10 y Server
 
@@ -42,7 +43,7 @@ Este proceso habilita los servicios “SSH Server Broker” y “SSH Server Prox
 * `CMD> netstat –anop tcp`, para comprobar que el puerto 22 está ahora levantado podemos ejecutar el siguiente comando.
 * Mediante los siguientes comandos PowerShell podemos configurar los servicios anteriores para que se inicien automáticamente
 (hacer como “Administrador):
-```
+```powershell
 PS> Set-Service –Name SshBroker –StartupType Automatic
 PS> Set-Service –Name SshProxy –StartupType Automatic
 ```
@@ -71,7 +72,7 @@ Para desactivar el servicio (no desinstalarlo) podemos “revertir” el proceso
 * `PS> Get-Service SshBroker,SshProxy`, comprobar el estado de los servicios.
 * También podemos deshabilitar desde PowerShell los servicios anteriores para que no se inicien de ninguna forma (hacer como
 “Administrador):
-```
+```powershell
 PS> Set-Service –Name SshBroker –StartupType Disable
 PS> Set-Service –Name SshProxy –StartupType Disable
 ```
@@ -92,21 +93,21 @@ Para instalarlo seguimos los siguientes pasos:
 2. Descomprimir en `C:\Program files\OpenSSH`. En caso de haber descargado la versión de 32 bits (OpenSSH-Win32), extraer el contenido del ZIP en `C:\Program files\OpenSSH (x86)`.
 3. `PS> cd ‘C:\Program files\OpenSSH’`, Iniciar PowerShell como Administrador y movernos hasta `C:\Program files\OpenSSH`:
 4. Ejecutar el script para instalar los servicios “sshd” y “ssh-agent”:
-```
+```powershell
 PS> Set-ExecutionPolicy –ExecutionPolicy Bypass
 PS> .\install-sshd.ps1
 ```
 5. Al terminar debe indicar que los servicios se han instalado de forma satisfactoria. Podemos comprobar que se han
 instalado los servicios con el siguiente comando: `PS> Get-Service sshd,ssh-agent`
 6. Generar las claves (certificados) del servidor:
-```
+```powershell
 PS> .\ssh-keygen.exe –A
 PS> .\FixHostFilePermissions.ps1 -Confirm:$false
 ```
 7. Habilitar la regla de nombre “SSH” en el Firewall de Windows para permitir (Allow) conexiones TCP entrantes
 (Inbound) en el puerto 22 (SSH): `PS> New-NetFirewallRule -Protocol TCP -LocalPort 22 -Direction Inbound -Action Allow -DisplayName SSH`
 8. Configuramos los servicios para que inicien automáticamente:
-```
+```powershell
 PS> Set-Service sshd -StartupType Automatic
 PS> Set-Service ssh-agent -StartupType Automatic
 ```
@@ -138,7 +139,7 @@ Para desinstalar el servidor OpenSSH de Windows seguimos los siguientes pasos:
 * Iniciar PowerShell como Administrador y movernos hasta “C:\Program files\OpenSSH”:
 `PS> cd ‘C:\Program files\OpenSSH’``
 * Ejecutar el script para desinstalar los servicios “sshd” y “ssh-agent”:
-```
+```powershell
 PS> Set-ExecutionPolicy –ExecutionPolicy Bypass
 PS> .\uninstall-sshd.ps1
 ```
@@ -236,7 +237,7 @@ Dicho comando creará dentro de nuestro directorio personal (C:\Users\<usuario>)
 * id_rsa.pub: clave pública del certificado
 
 Esta última será la que hay que copiar en el servidor:
-```
+```bash
 CMD> ssh-keygen –t rsa
 Generating public/private rsa key pair.
 
@@ -277,7 +278,7 @@ Otros parámetros de interés
 
 Algunos de los parámetros que podemos configurar en el servidor mediante su fichero “C:\Program files\OpenSSH\sshd_config”,
 son los siguientes:
-```
+```ini
 # El puerto que abre el servidor (por defecto para SSH es el 22)
 Port 22
 # Dirección de la interfaz o interfaces de red a través de las que escucha el servidor SSH
@@ -303,15 +304,22 @@ Banner C:\Program files\OpenSSH\bienvenida.txt
 
 # 7. Alternativas a OpenSSH en Windows
 
-Servidores
-* FreeSSHd: http://www.freesshd.com/
-* KpyM: http://www.kpym.com/2/kpym/index.htm
-Clientes
-* WinSCP: https://winscp.net/eng/docs/lang:es
-Referencias
-* How-to enable, login to, or disable Microsoft SSH Server in Windows 10: https://www.ctrl.blog/entry/how-to-win10-ssh-service#section-mssshserv-security
-* Install Win32 OpenSSH: https://github.com/PowerShell/Win32-OpenSSH/wiki/Install-Win32-OpenSSH
-* Setup a free SSH server on Windows 7 https://www.techrepublic.com/blog/tr-dojo/set-up-a-free-ssh-server-on-windows-7-with-freesshd/
+### Servidores
+
+* [FreeSSHd](http://www.freesshd.com/) 
+* [KpyM](http://www.kpym.com/2/kpym/index.htm) 
+
+### Clientes
+
+* [WinSCP](https://winscp.net/eng/docs/lang:es) 
+
+# Referencias
+
+* [How-to enable, login to, or disable Microsoft SSH Server in Windows 10](https://www.ctrl.blog/entry/how-to-win10-ssh-service#section-mssshserv-security)
+
+* [Install Win32 OpenSSH](https://github.com/PowerShell/Win32-OpenSSH/wiki/Install-Win32-OpenSSH)
+
+* [Setup a free SSH server on Windows 7](https://www.techrepublic.com/blog/tr-dojo/set-up-a-free-ssh-server-on-windows-7-with-freesshd/) 
 
 ----
 
