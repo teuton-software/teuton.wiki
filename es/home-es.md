@@ -1,6 +1,6 @@
 # Teuton
 
-(Antes se llamaba SysadminGame)_
+_(Antes se llamaba SysadminGame)_
 
 ```
 TEUTON son unidades de pruebas para máquinas.
@@ -53,14 +53,14 @@ Para ejecutar el test/reto de ejemplo con [Teuton](./comando.md) haremos:
 
 # Documentación
 
-* [Vídeos](./videos.md)
-* [Modos de uso](./modos.md)
-* [Instalación](./instalar.md)
-* [Comando principal Teuton](./comando.md)
-* [Ejemplos](./ejemplos/README.md)
-* [Creando la primera actividad](./primera-actividad.md)
-* [Palabras clave del DSL](./dsl/README.md)
-* [Proyecto](./proyectos/servidor-de-retos.md): Montar un servidor de retos
+* [Vídeos](./videos-es)
+* [Modos de uso](./modes-es)
+* [Instalación](./installtion-es)
+* [Comando principal Teuton](./command-es)
+* [Ejemplos](./ejemplos/README)
+* [Creando la primera actividad](./first-activity-es)
+* [Palabras clave del DSL](./dsl/keywords-es)
+* [Proyecto](./proyectos/servidor-de-retos): Montar un servidor de retos
 
 ---
 

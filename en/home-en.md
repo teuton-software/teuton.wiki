@@ -65,13 +65,14 @@ Every TEUTON challenge/activity consists of 2 files. Let's look at this demo:
 
 | File                          | Description |
 | ----------------------------- | ----------- |
-| docs/examples/example-01.rb   | Defines TEUTON activity (DSL) |
-| docs/examples/example-01.yaml | Configuration file with every student machine |
+| examples/example-01.rb   | Defines TEUTON activity (DSL) |
+| examples/example-01.yaml | Configuration file with every student machine |
 
 Run this demo with [Teuton](./docs/en/command.md) with:
-`ruby teuton docs/example/example-01.rb`
+`ruby teuton examples/example-01.rb`
 
 > **Results**
+>
 > * You will see a brief *report on the screen* during execution.
 > * The extended *output files* are saved into `./var/example-01/out/` directory.
 > * There exists more activities into the `dvarrui/teuton-challenges` GitHub repository. This is a good place where save your own TEUTON challenges.
