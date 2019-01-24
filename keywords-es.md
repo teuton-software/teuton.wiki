@@ -11,7 +11,7 @@ definir elementos que se pueden evaluar.
 
 | DSL                  | Descripción |
 | :------------------- | :---------- |
-| [task](./keyword-task-es)    | Definir un grupo de objetivos o elementos de comprobación. |
+| [group](./keyword-group-es)    | Definir un grupo de objetivos o elementos de comprobación. |
 | [target](./keyword-target-es)| Describir el objetivo que vamos a evaluar. |
 | [goto](./keyword-goto-es)    | Ejecutar un comando en las máquinas remotas o en local. |
 | [run](./run.md)    | Ejecutar un comando en la máquina local. |
@@ -21,20 +21,21 @@ definir elementos que se pueden evaluar.
 # Instrucciones para ejecutar
 
 La palabras clave del DSL para iniciar la ejecución de las tareas definidas
-es `start`, y se usa de la siguiente forma:
+es `play`, y se usa de la siguiente forma:
 
 ```
-    start do
+    play do
       ...
     end
 ```
 
 * Escribiremos esta instrucción al final de cada script, para indicar que puede
 comenzar el proceso de evaluación.
-* Las instrucciones `task` definen las pruebas que queremos realizar, pero la instrucción
-`start` es la que finalmente inicia la ejecución de las pruebas de evaluación
+* Las instrucciones `task/goal` definen las pruebas que queremos realizar, pero la instrucción
+`play` es la que finalmente inicia la ejecución de las pruebas de evaluación
 dentro de cada una de las máquinas de cada caso.
 * Si no escribimos esta instrucción las pruebas no se van a ejecutar.
+* También se puede usar `start` pero está es desuso.
 
 # Instrucciones para los informes
 
