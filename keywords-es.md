@@ -31,7 +31,7 @@ es `play`, y se usa de la siguiente forma:
 
 * Escribiremos esta instrucción al final de cada script, para indicar que puede
 comenzar el proceso de evaluación.
-* Las instrucciones `task/goal` definen las pruebas que queremos realizar, pero la instrucción
+* Las instrucciones `target` o `goal` definen cada una de las pruebas que queremos realizar, pero la instrucción
 `play` es la que finalmente inicia la ejecución de las pruebas de evaluación
 dentro de cada una de las máquinas de cada caso.
 * Si no escribimos esta instrucción las pruebas no se van a ejecutar.
