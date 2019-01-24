@@ -1,7 +1,3 @@
-
-
-# example-02
-
 ## Objetivos
 
 * En este ejemplo, vamos a hacer uso del fichero de configuración.
@@ -12,8 +8,8 @@
 
 ## Requisitos
 
-* Script: [example-02.rb](../../../examples/example-02.rb)
-* Fichero de configuración: [example-02.yaml](../../../examples/example-02.yaml)
+* Script: [example-02.rb](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-02.rb)
+* Fichero de configuración: [example-02.yaml](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-02.yaml)
 * Descripción: *Personalizar cada caso usando el fichero de configuración.*
 * Requisitos: En este ejemplo se ejecutan comandos de GNU/Linux en *localhost*.
 
@@ -54,7 +50,7 @@ tener los mismos parámetros, pero pueden tener valores diferentes.
 ## Ejecución del script
 
 Ejecutamos el script con `./project docs/examples/example-02.rb` y vemos la
-siguiente [salida por pantalla](./resume.txt).
+siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/02/resume.txt).
 
 Aquí lo más importante es ver en TARGETS HISTORY el resumen de todos los casos analizados
 con su evaluación final. En este ejemplo, tenemos 2 casos:
@@ -77,11 +73,11 @@ var/example-02/out/
 ### Informe de salida para `case-01`
 
 Veamos el informe del caso 01, consultando el fichero `var/example-02/out/case-01.txt`.
-[Consultar fichero](./case-01.txt).
+[Consultar fichero](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/02/case-01.txt).
 
 ### Informe de salida para `case-02`
 Ahora vemos el informe del caso 02, consultando el fichero `var/example-02/out/case-02.txt`.
-[Consultar fichero](./case-02.txt).
+[Consultar fichero](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/02/case-02.txt).
 
 ## Recordatorio
 
