@@ -3,7 +3,7 @@
 - [Modos de uso](modes-es)
 - [Instalación](installation-es)
 - [Comando principal Teuton](command-es)
-- [Ejemplos](./ejemplos/README)
+- [Ejemplos](examples-es)
 - [Creando la primera actividad](first-activity-es)
 - [Palabras clave del DSL](keywords-es)
-- [Proyecto](servidor-de-retos): Montar un servidor de retos
+- [Proyecto: Servidor de retos](challenge-server-es)

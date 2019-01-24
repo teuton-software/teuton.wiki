@@ -1,5 +1,3 @@
-
-
 # example-01
 
 ## Objetivos
@@ -13,8 +11,8 @@
 
 ## Requisitos
 
-* Script: [example-01.rb](../../../examples/example-01.rb)
-* Fichero de configuración: [example-01.yaml](../../../examples/example-01.yaml)
+* Script: [example-01.rb](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.rb)
+* Fichero de configuración: [example-01.yaml](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.yaml)
 * Descripción: *Comprueba si existe el usuario *obiwan* en la máquina *localhost*.*
 * Requisitos: En este ejemplo se ejecutan comandos de GNU/Linux en *localhost*.
 * SO localhost: GNU/Linux
@@ -40,8 +38,8 @@ sólo contiene un caso. Este caso tiene los siguientes parámetros:
 
 ## Ejecución del script
 
-Para ejecutar el script hacemos `./teuton docs/examples/example-01.rb`, y
-veremos la siguiente [salida por pantalla](./resume.txt):
+Para ejecutar el script hacemos `./teuton challenges/docs/examples/example-01.rb`, y
+veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/01/resume.txt):
 
 En la sección *TARGETS HISTORY* vemos el resumen de todos los casos analizados
 con su evaluación final. En este ejemplo, sólo tenemos un caso (case_01) que
@@ -64,7 +62,7 @@ var/example-01/out/
 ```
 
 Puesto que nuestro caso es el 01, consultaremo el fichero `var/example-01/out/case-01.txt`.
-[Ver ejemplo](./case-01.txt).
+[Ver ejemplo](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/01/case-01.txt).
 
 Como vemos en *TARGETS HISTORY* (que es donde se registran las acciones sobre los objetivos),
 hay una acción puntuada con 0 puntos, en la que se esperaba como resultado un 1 y

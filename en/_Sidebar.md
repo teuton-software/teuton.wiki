@@ -1,1 +1,10 @@
-English sidebar
+- [Teuton](home-en)
+- [Videos](videos-en)
+- [Modes of use](modes-en)
+- [Installation](installation-en)
+- [Teuton main command](command-en)
+- [Examples](https://github.com/dvarrui/teuton-challenges/tree/master/docs/examples)
+- [Creating first activity](first-activity-en)
+- [DSL keywords](keywords-en)
+- [Project: Challenge Server](challenge-server-es)
+
