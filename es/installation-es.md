@@ -1,32 +1,43 @@
 # Proceso de instalación y software necesario
 
-Para usar *Teuton* hay distintos [modos](./modes-es).
-Pero cada modo hay dos tipos de nodos o instalaciones. Estas son:
+Para usar *Teuton* hay distintos [modos](./modes-es). Para cada modo hay dos tipos de nodos o instalaciones:
 
-* **Instalación de Nodo-T o nodo teutón**: Es un host que tiene instalado el software Teutón.
+* **Instalación de Nodo-T o nodo teutón**: Es un host que tiene instalado el software Teuton.
 * **Instalación de Nodo-S o nodo SSH**: Es un host que tiene instalado el servidor SSH.
 
----
+## Instalación del NODO-T
 
-# Instalación del NODO-T
+### NODO-T: Instalación para OpenSUSE
 
-## NODO-T: Instalación para OpenSUSE
+Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh) y ejecutarlo como `root`:
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh) y ejecutarlo:
+```bash
+curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh | sh
+```
 
-`curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh | sh`
+### NODO-T: Instalación para Debian
 
-## NODO-T: Instalación para Debian
+Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh) y ejecutarlo como `root`:
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh) y ejecutarlo:
+```bash
+curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh | sh
+```
 
-`curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh | sh`
+### NODO-T: Instalación en Windows
 
-## NODO-T: Instalación en Windows
+Ejecutar el siguiente comando como `Administrador`desde:
 
-* Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_t-node_install.bat) y ejecutarlo:
+* Símbolo del sistema (CMD)
 
-`curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_t-node_install.bat > windows_t-node_install.bat`
+```
+@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_t-node_install.ps1'))" && SET "PATH=%PATH%;%PROGRAMFILES%\teuton"
+```
+
+* PowerShell (PS)
+
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_t-node_install.ps1'))
+```
 
 ## NODO-T: Instalación manual
 
@@ -40,27 +51,38 @@ Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/
 | 6  | Descargar los retos de ejemplo | `rake get_challenges` |
 | 7  | Comprobación final | `rake` |
 
----
-
-# Instalación del NODO-S
+## Instalación del NODO-S
 
 Esto es, cómo instalar el servidor SSH.
 
 > El usuario del NODO-T debe conocer usuario/clave del NODO-S.
 
-## NODO-S: Instalación para OpenSUSE
+### NODO-S: Instalación para OpenSUSE
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_s-node_install.sh) y ejecutarlo:
+Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_s-node_install.sh) y ejecutarlo como `root`:
 
 `curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_s-node_install.sh | sh`
 
-## NODO-S: Instalación para Debian
+### NODO-S: Instalación para Debian
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_s-node_install.sh) y ejecutarlo:
+Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_s-node_install.sh) y ejecutarlo como `root`:
 
 `curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_s-node_install.sh | sh`
 
-## NODO-S: Configuración en Windows
+### NODO-S: Configuración en Windows
 
-* [Instalar Servidor SSH en Windows](windows-ssh-installation-es)
-* [Instalar Servidor Telnet en Windows](windows-telnet-installation-es) NO recomendado.
+Ejecutar el siguiente comando como `Administrador`desde:
+
+* Símbolo del sistema (CMD)
+
+```
+@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_s-node_install.ps1'))"
+```
+
+* PowerShell (PS)
+
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_s-node_install.ps1'))
+```
+
+> Es necesario especificar la contraseña del usuario `teuton`.
