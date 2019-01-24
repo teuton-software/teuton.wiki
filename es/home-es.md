@@ -31,18 +31,18 @@ SSH y Telnet.
 
 ---
 
-# Demostración rápida**
+# Demostración rápida
 
 Cada test/reto/actividad consiste de 2 ficheros. Echemos un vistazo al siguiente ejemplo:
 
 | Fichero | Descripción |
 | ------- | ----------- |
-| [./docs/examples/example-01.rb](../examples/example-01.rb) | Script que define el test/reto|
-| [./docs/examples/example-01.yaml](../examples/example-01.yaml) | Fichero que contiene las configuraciones para cada máquina evaluada (casos) |
+| [example-01.rb](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.rb) | Script que define el test/reto|
+| [example-01.yaml](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.yaml) | Fichero que contiene las configuraciones para cada máquina evaluada (casos) |
 
-Para ejecutar el test/reto de ejemplo con [Teuton](./comando.md) haremos:
+Para ejecutar el test/reto de ejemplo con [Teuton](command-es) haremos:
 
-`./teuton play docs/examples/example-01.rb`
+`./teuton play challenges/docs/examples/example-01.rb`
 
 > **Resultados**
 > * Veremos un breve *informe en la pantalla*.
@@ -50,24 +50,6 @@ Para ejecutar el test/reto de ejemplo con [Teuton](./comando.md) haremos:
 > * Existen más actividades en el repositorio de GitHub `dvarrui/teuton-challenges`. Este es un buen sitio donde guardar los scripts que vayamos creando para definir nuestras actividades. Periódicamente irán apareciendo nuevos retos.
 
 ---
-
-# Documentación
-
-* [Vídeos](./videos-es)
-* [Modos de uso](./modes-es)
-* [Instalación](./installtion-es)
-* [Comando principal Teuton](./command-es)
-* [Ejemplos](./ejemplos/README)
-* [Creando la primera actividad](./first-activity-es)
-* [Palabras clave del DSL](./dsl/keywords-es)
-* [Proyecto](./proyectos/servidor-de-retos): Montar un servidor de retos
-
----
-
-# Contacto
-
-* **Correo**: `teuton.software@protonmail.com`
-* **Twitter**: `@SoftwareTeuton`
 
 **Teuton** está bien, pero se puede mejorar (como todo en la vida).
 Me gustaría que otros usuarios (interesados en sistemas, unidades de prueba y/o en educación) la conozcan, y recibir comentarios, sugerencias o colaboraciones para mejorar la herramientas.

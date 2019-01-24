@@ -1,1 +1,9 @@
-Sidebar en español
+- [Teuton](home-es)
+- [Vídeos](videos-es)
+- [Modos de uso](modes-es)
+- [Instalación](installation-es)
+- [Comando principal Teuton](command-es)
+- [Ejemplos](./ejemplos/README)
+- [Creando la primera actividad](first-activity-es)
+- [Palabras clave del DSL](keywords-es)
+- [Proyecto](servidor-de-retos): Montar un servidor de retos
