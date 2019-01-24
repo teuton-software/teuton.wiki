@@ -53,14 +53,14 @@ Para ejecutar el test/reto de ejemplo con [Teuton](./comando.md) haremos:
 
 # Documentación
 
-* [Vídeos](./videos-es.md)
-* [Modos de uso](./modes-es.md)
-* [Instalación](./installtion-es.md)
-* [Comando principal Teuton](./command-es.md)
-* [Ejemplos](./ejemplos/README.md)
-* [Creando la primera actividad](./first-activity-es.md)
-* [Palabras clave del DSL](./dsl/keywords-es.md)
-* [Proyecto](./proyectos/servidor-de-retos.md): Montar un servidor de retos
+* [Vídeos](./videos-es)
+* [Modos de uso](./modes-es)
+* [Instalación](./installtion-es)
+* [Comando principal Teuton](./command-es)
+* [Ejemplos](./ejemplos/README)
+* [Creando la primera actividad](./first-activity-es)
+* [Palabras clave del DSL](./dsl/keywords-es)
+* [Proyecto](./proyectos/servidor-de-retos): Montar un servidor de retos
 
 ---
 
