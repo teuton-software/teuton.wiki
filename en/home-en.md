@@ -1,6 +1,6 @@
 # Teuton
 
-(SysadminGame was his older name)_
+_(SysadminGame was his older name)_
 
 ```
 TEUTON are test units for machines (everything).
@@ -10,7 +10,7 @@ TEUTON tests tons of goals on tons of machines.
 DSL to write test units for machines (and everything).
 Easily check if a group of real/virtual machines satisfies a list of targets/goals.
 
-![logo](images/logo.png)
+![logo](https://raw.githubusercontent.com/wiki/dvarrui/teuton/images/logo.png)
 
 ---
 

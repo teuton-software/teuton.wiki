@@ -1,5 +1,5 @@
-![logo](images/logo.png)
+![logo](https://raw.githubusercontent.com/wiki/dvarrui/teuton/images/logo.png)
 
-* EN - [English documentation](English)
-* ES - [Spanish documentation](Español)
+* EN - [English documentation](Home-en)
+* ES - [Documentación en español](Home-es)
 

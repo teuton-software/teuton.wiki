@@ -10,7 +10,7 @@ TEUTON comprueba toneladas de objetivos en toneladas de máquinas.
 Es un DSL para escribir `Unidades de Prueba para todo`. Por ejemplo,
 sirve para comprobar si un grupo de máquinas satisface una lista de objetivos o requisitos.
 
-![logo](images/logo.png)
+![logo](https://raw.githubusercontent.com/wiki/dvarrui/teuton/images/logo.png)
 
 ---
 
@@ -31,7 +31,7 @@ SSH y Telnet.
 
 ---
 
-# Demostración rápida
+# Demostración rápida**
 
 Cada test/reto/actividad consiste de 2 ficheros. Echemos un vistazo al siguiente ejemplo:
 
