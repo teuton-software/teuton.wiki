@@ -8,7 +8,7 @@
 
 Para crear un esquelo del nuevo proyecto:
 * `cd DIR/DE/TRABAJO`
-* `./teuton create foo`.
+* `teuton create foo`.
 
 Este comando nos crea:
 * `foo/start.rb`: Script
@@ -69,6 +69,6 @@ con sus propios parámetros. El script usa esta información cuando ejecuta cada
 
 > Ya sólo queda ejecutar el script
 >
-> `./teuton foo/`
+> `teuton foo/`
 >
 > _¡Eso es todo!_
