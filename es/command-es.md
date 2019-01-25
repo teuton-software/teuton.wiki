@@ -5,9 +5,9 @@
 Para ejecutar una actividad lo haremos de cualquiera de las siguientes formas:
 
 ```bash
-$ ./teuton docs/example/example-01.rb          # RECOMMENDED: Use this!
+./teuton docs/example/example-01.rb          # RECOMMENDED: Use this!
 
-$ ./teuton play docs/example/example-01.rb     # Long way
+./teuton play docs/example/example-01.rb     # Long way
 ruby teuton docs/example/example-01.rb       # Windows way
 ruby teuton play docs/example/example-01.rb  # Windows long way
 ```
@@ -89,6 +89,6 @@ $ ./teuton test docs/examples/example-01.rb
 | ---------------- | ------------------------------- |
 | ./teuton         | Muestra la ayuda del programa   |
 | ./teuton version | Muestra la versión del programa |
-| ./teuton play    | Ejecutar un reto  |
+| ./teuton play FILENAME | Ejecutar el reto FILEPATH |
 | ./teuton test    | Comprobar un reto |
 | ./teuton create  | Crear un esqueleto para un nuevo reto |
