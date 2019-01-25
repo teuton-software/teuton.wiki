@@ -6,12 +6,14 @@
 
 ## PASO 1: Crear los ficheros base
 
-Podemos crear los ficheros manualmente o bien ejecutar `./teuton create teuton-challenges/foo`.
+Para crear un esquelo del nuevo proyecto:
+* `cd DIR/DE/TRABAJO`
+* `./teuton create foo`.
 
 Este comando nos crea:
-* `teuton-challenges/foo/start.rb`: Script
-* `teuton-challenges/foo/config.yaml`: Fichero de configuración YAML
-* `teuton-challenges/foo/.gitignore`: Para prevenir la subida de ficheros YAML al repositorio Git.
+* `foo/start.rb`: Script
+* `foo/config.yaml`: Fichero de configuración YAML
+* `foo/.gitignore`: Para prevenir la subida de ficheros YAML al repositorio Git.
 
 > También podemos crear manualmente estos ficheros.
 
@@ -19,11 +21,11 @@ Este comando nos crea:
 
 ## PASO 2: Personalizar los objetivos
 
-Segundo, escribimos los objetivos usando las palabras del DSL:
+Escribimos nuestros objetivos del reto, usando las palabras clave:
 `target`, `goto` y `expect`. Veamos un ejemplo:
 
 ```ruby
-task "Crear el usuario gandalf" do
+group "Reto de prueba" do
 
 	target "Existe el usuario <gandalf>"
 	goto :host1, :exec => "id gandalf"
@@ -34,8 +36,8 @@ end
 
 El ejemplo anterior comprueba que exista el usuario *gandalf* en la máquina *host1*.
 
-> Veamos lo que significan estas palabras del DSL:
-> * `target "Existe el usuario <gandalf>"`, Define un texto que describe el objetivo que vamos a comprobar con nuestras propias palabras. De esta forma cuando leamos el informe nos será más sencillo de interpretar los resultados.
+> Veamos lo que significan estas keywords:
+> * `target "Existe el usuario <gandalf>"`, Define un texto que describe el objetivo que vamos a comprobar con nuestras propias palabras. De esta forma cuando leamos el informe nos será más sencillo interpretar los resultados.
 > * `goto :host1, :exec => "id gandalf"`: Ejecuta el comando especificado
 dentro de la máquina *host1*. Por defecto, la conexión con la máquina remota se hace usando SSH.
 > * `expect result.count.equal(1)`: Después de ejecutar el comando necesitamos comprobar si contando el número de líneas del resultado obtenido coincide con el valor esperado. Esto es, 1.
@@ -45,7 +47,7 @@ dentro de la máquina *host1*. Por defecto, la conexión con la máquina remota 
 ## PASO 3: Personalizar el fichero de configuración
 
 Como paso final, necesitamos un fichero de configuración en formato YAML
-(`teuton-challenges/foo/config.yaml`). Este fichero contiene los parámetros y configuraciones de los hosts usados por nuestro script.
+(`foo/config.yaml`) o JSON. Este fichero contiendrá los parámetros, y las configuraciones de los hosts, usados por nuestro reto.
 
 > Veamos un ejemplo:
 >
@@ -65,10 +67,8 @@ Como paso final, necesitamos un fichero de configuración en formato YAML
 El fichero de configuración anterior configura 2 casos (concursantes)
 con sus propios parámetros. El script usa esta información cuando ejecuta cada caso.
 
----
-
-## PASO 4: Ejecutar el script
-
-`./teuton teuton-challenges/foo/start.rb`
-
-_¡Eso es todo!_
+> Ya sólo queda ejecutar el script
+>
+> `./teuton foo/`
+>
+> _¡Eso es todo!_
