@@ -25,6 +25,11 @@ curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_i
 
 ### NODO-T: Instalación en Windows
 
+Requerimientos:
+
+* Windows 7+ / Windows Server 2003+
+* PowerShell v2+
+
 Ejecutar el siguiente comando como `Administrador`desde:
 
 * Símbolo del sistema (CMD)
@@ -57,21 +62,22 @@ Esto es, cómo instalar el servidor SSH.
 
 > El usuario del NODO-T debe conocer usuario/clave del NODO-S.
 
-### NODO-S: Instalación para OpenSUSE
+### NODO-S: Instalación para GNU/Linux
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_s-node_install.sh) y ejecutarlo como `root`:
+Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_s-node_install.sh) y ejecutarlo como `root`:
 
-`curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_s-node_install.sh | sh`
-
-### NODO-S: Instalación para Debian
-
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_s-node_install.sh) y ejecutarlo como `root`:
-
-`curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_s-node_install.sh | sh`
+```bash
+wget -qO- https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_s-node_install.sh | bash
+```
 
 ### NODO-S: Configuración en Windows
 
-Ejecutar el siguiente comando como `Administrador`desde:
+Requerimientos:
+
+- Windows 7+ / Windows Server 2003+
+- PowerShell v2+
+
+Ejecutar el siguiente comando como `Administrador` desde:
 
 * Símbolo del sistema (CMD)
 
