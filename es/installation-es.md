@@ -12,7 +12,7 @@ Para usar *Teuton* hay distintos [modos](./modes-es). Para cada modo hay dos tip
 Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh) y ejecutarlo como `root`:
 
 ```bash
-curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh | sh
+curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh | bash
 ```
 
 ### NODO-T: Instalación para Debian
@@ -20,7 +20,7 @@ curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node
 Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh) y ejecutarlo como `root`:
 
 ```bash
-curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh | sh
+curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh | bash
 ```
 
 ### NODO-T: Instalación en Windows
@@ -30,7 +30,7 @@ Requerimientos:
 * Windows 7+ / Windows Server 2003+
 * PowerShell v2+
 
-Ejecutar el siguiente comando como `Administrador`desde:
+Ejecutar el siguiente comando como `Administrador` desde:
 
 * Símbolo del sistema (CMD)
 
@@ -44,13 +44,13 @@ Ejecutar el siguiente comando como `Administrador`desde:
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_t-node_install.ps1'))
 ```
 
-## NODO-T: Instalación manual
+### NODO-T: Instalación manual
 
 | Id | Paso             | Descripción |
 | -- | ---------------- | ----------- |
 | 1  | Instalar git     |  |
-| 2  | Instalar ruby    | Se requiere porque el programa está desarrollado en ruby. Ejecutar `ruby -v` (2.1.3p242) para comprobar la versión actual de ruby. |
-| 3  | Instalar rake | Usar comando `gem install rake`. Luego para comprobar la versión hacer `rake --version` (>= 10.4.2) |
+| 2  | Instalar ruby    | Se requiere porque el programa está desarrollado en ruby. Ejecutar `ruby -v` (2.1.3p242+) para comprobar la versión actual de ruby. |
+| 3  | Instalar rake | Usar comando `gem install rake`. Luego para comprobar la versión hacer `rake --version` (10.4.2+) |
 | 4  | Descargar el proyecto | (a) `git clone https://github.com/dvarrui/teuton.git` (b) Descargando el zip desde la página del repositorio GitHub |
 | 5  | Instalar las gemas | `cd teuton`, entrar en la carpeta del proyecto, y ejecutar `rake gems` para instalar las bibliotecas (gemas) necesarias en nuestro sistema |
 | 6  | Descargar los retos de ejemplo | `rake get_challenges` |
