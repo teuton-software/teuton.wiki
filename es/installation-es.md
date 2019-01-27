@@ -7,20 +7,12 @@ Para usar *Teuton* hay distintos [modos](./modes-es). Para cada modo hay dos tip
 
 ## Instalación del NODO-T
 
-### NODO-T: Instalación para OpenSUSE
+### NODO-T: Instalación para GNU/Linux
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh) y ejecutarlo como `root`:
-
-```bash
-curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/opensuse_t-node_install.sh | bash
-```
-
-### NODO-T: Instalación para Debian
-
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh) y ejecutarlo como `root`:
+Ejecutar el siguiente comando como `root`:
 
 ```bash
-curl https://raw.githubusercontent.com/dvarrui/teuton/master/bin/debian_t-node_install.sh | bash
+wget -qO- https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_t-node_install.sh | bash
 ```
 
 ### NODO-T: Instalación en Windows
@@ -48,12 +40,11 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 
 | Id | Paso             | Descripción |
 | -- | ---------------- | ----------- |
-| 1  | Instalar git     |  |
-| 2  | Instalar ruby    | Se requiere porque el programa está desarrollado en ruby. Ejecutar `ruby -v` (2.1.3p242+) para comprobar la versión actual de ruby. |
-| 3  | Instalar rake | Usar comando `gem install rake`. Luego para comprobar la versión hacer `rake --version` (10.4.2+) |
-| 4  | Descargar el proyecto | (a) `git clone https://github.com/dvarrui/teuton.git` (b) Descargando el zip desde la página del repositorio GitHub |
-| 5  | Instalar las gemas | `cd teuton`, entrar en la carpeta del proyecto, y ejecutar `rake gems` para instalar las bibliotecas (gemas) necesarias en nuestro sistema |
-| 6  | Descargar los retos de ejemplo | `rake get_challenges` |
+| 1  | Instalar Git     |  |
+| 2  | Instalar Ruby    | Se requiere porque el programa está desarrollado en ruby. Ejecutar `ruby -v` (2.1.3p242+) para comprobar la versión actual de ruby. |
+| 3  | Instalar Rake | Usar comando `gem install rake`. Luego para comprobar la versión hacer `rake --version` (10.4.2+). |
+| 4  | Descargar el proyecto | (a) `git clone https://github.com/dvarrui/teuton.git` (b) Descargando y descomprimiendo el [zip](https://github.com/dvarrui/teuton-panel/archive/master.zip). |
+| 5  | Instalar las gemas | `cd teuton` para entrar en la carpeta del proyecto, y ejecutar `rake gems` para instalar las bibliotecas (gemas) necesarias en nuestro sistema. |
 | 7  | Comprobación final | `rake` |
 
 ## Instalación del NODO-S
@@ -64,7 +55,7 @@ Esto es, cómo instalar el servidor SSH.
 
 ### NODO-S: Instalación para GNU/Linux
 
-Descargar [fichero](https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_s-node_install.sh) y ejecutarlo como `root`:
+Ejecutar el siguiente como `root`:
 
 ```bash
 wget -qO- https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_s-node_install.sh | bash
