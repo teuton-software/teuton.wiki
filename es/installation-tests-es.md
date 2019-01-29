@@ -4,6 +4,7 @@
 
 | Sistema                         | Resultado | Problema                                              |
 | ------------------------------- | --------- | ----------------------------------------------------- |
+| CentOS 7 (64 bits)              | []        |                                                       |
 | Debian 9.7.0 (64 bits)          | [X]       |                                                       |
 | Fedora 29 Workstation (64 bits) | []        |                                                       |
 | LinuxMint 18.3 (64 bits)        | []        |                                                       |
@@ -17,6 +18,7 @@
 
 | Sistema                         | Resultado | Problema |
 | ------------------------------- | --------- | -------- |
+| CentOS 7 (64 bits)              | []        |          |
 | Debian 9.7.0 (64 bits)          | []        |          |
 | Fedora Workstation 29 (64 bits) | []        |          |
 | LinuxMint 18.3 (64 bits)        | []        |          |
