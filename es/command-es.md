@@ -85,6 +85,15 @@ $ ./teuton test docs/examples/example-01.rb
 
 # Otras opciones
 
+<<<<<<< HEAD
+| Comando          | Descripción                     |
+| ---------------- | ------------------------------- |
+| ./teuton         | Muestra la ayuda del programa   |
+| ./teuton version | Muestra la versión del programa |
+| ./teuton play FILENAME | Ejecutar el reto FILEPATH |
+| ./teuton test    | Comprobar un reto |
+| ./teuton create  | Crear un esqueleto para un nuevo reto |
+=======
 | Comando                 | Descripción                     |
 | ----------------------- | ------------------------------- |
 | ./teuton                | Muestra la ayuda del programa   |
@@ -92,3 +101,4 @@ $ ./teuton test docs/examples/example-01.rb
 | ./teuton play DIRPATH   | Ejecutar el reto DIRPATH        |
 | ./teuton test DIRPATH   | Comprobar el reto DIRPATH       |
 | ./teuton create DIRPATH | Crear un esqueleto para un nuevo reto |
+>>>>>>> 3c7e2f95feeac78cf929674ba1d8cc8a855c9917
