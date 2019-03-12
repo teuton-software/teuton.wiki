@@ -17,6 +17,16 @@ Ejecutar el siguiente comando como `root`:
 wget -qO- https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_t-node_install.sh | bash
 ```
 
+### NODO-T: Instalación para Mac OS X
+
+Ejecutar el siguiente comando con un usuario administrador (perteneciente al grupo `admin`):
+
+```bash
+curl -sL https://raw.githubusercontent.com/dvarrui/teuton/master/bin/macosx_t-node_install.sh | bash
+```
+
+> No ejecutar como `root`.
+
 ### NODO-T: Instalación en Windows
 
 Requerimientos:
@@ -57,13 +67,21 @@ Esto es, cómo instalar el servidor SSH.
 
 ### NODO-S: Instalación para GNU/Linux
 
-Ejecutar el siguiente como `root`:
+Ejecutar el siguiente comando como `root`:
 
 ```bash
 wget -qO- https://raw.githubusercontent.com/dvarrui/teuton/master/bin/linux_s-node_install.sh | bash
 ```
 
-### NODO-S: Configuración en Windows
+### NODO-S: Instalación para Mac OS X
+
+Ejecutar el siguiente comando como `root`:
+
+```bash
+curl -sL https://raw.githubusercontent.com/dvarrui/teuton/master/bin/macosx_s-node_install.sh | bash
+```
+
+### NODO-S: Instalación en Windows
 
 Requerimientos:
 
@@ -84,4 +102,3 @@ Ejecutar el siguiente comando como `Administrador` desde:
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_s-node_install.ps1'))
 ```
 
-> Es necesario especificar la contraseña del usuario `teuton`.
