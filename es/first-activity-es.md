@@ -1,16 +1,17 @@
 # Creación de nuestro primer reto
 
-¿Cómo crear nuestro propio reto en tres pasos?
-
----
+¿Cómo crear nuestro propio reto en unos pocos pasos?
 
 ## PASO 1: Crear los ficheros base
 
 Para crear un esquelo del nuevo proyecto:
-* `cd DIR/DE/TRABAJO`
-* `teuton create foo`.
 
-Este comando nos crea:
+```bash
+cd PATH/TO/PROJECTS
+teuton create foo
+```
+
+El último comando crea:
 * `foo/start.rb`: Script
 * `foo/config.yaml`: Fichero de configuración YAML
 * `foo/.gitignore`: Para prevenir la subida de ficheros YAML al repositorio Git.
@@ -26,11 +27,9 @@ Escribimos nuestros objetivos del reto, usando las palabras clave:
 
 ```ruby
 group "Reto de prueba" do
-
 	target "Existe el usuario <gandalf>"
 	goto :host1, :exec => "id gandalf"
 	expect result.count.equal(1)
-
 end
 ```
 
@@ -51,24 +50,28 @@ Como paso final, necesitamos un fichero de configuración en formato YAML
 
 > Veamos un ejemplo:
 >
-> ```
+> ```yaml
 > ---
 > :global:
 >   :host1_username: root
 > :cases:
 > - :tt_members: Student 01
->   :host1_ip: 1.1.1.1
->   :host1_password: clave-root-para-student-01
+>   	:host1_ip: 1.1.1.1
+>   	:host1_password: clave-root-para-student-01
 > - :tt_members: Student 02
->   :host1_ip: 2.2.2.2
->   :host1_password: clave-root-para-student-02
+>   	:host1_ip: 2.2.2.2
+>   	:host1_password: clave-root-para-student-02
 > ```
 
 El fichero de configuración anterior configura 2 casos (concursantes)
 con sus propios parámetros. El script usa esta información cuando ejecuta cada caso.
 
-> Ya sólo queda ejecutar el script
->
-> `teuton foo/`
->
-> _¡Eso es todo!_
+## Paso 4: Ejecutar el reto
+
+Ya sólo queda ejecutar el reto:
+
+```bash
+$ teuton foo
+```
+
+_¡Eso es todo!_

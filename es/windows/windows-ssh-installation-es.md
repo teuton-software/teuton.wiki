@@ -152,9 +152,6 @@ Para hacerlo debemos realizar la siguiente modificación en el "Registro de Wind
 4. Dentro de la clave "OpenSSH”, creamos un "Valor de cadena” (REG_SZ) con el nombre "DefaultShell” y cuyo valor es la ruta al ejecutable de PowerShell:
 `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`
 
-Al terminar el proceso, el "Registro de Windows” debe quedar de la siguiente forma:
-![Imagen](images/w10-registro-powershell.png)
-
 Ahora, en la próxima conexión por SSH al servidor se iniciará por defecto PowerShell en vez del "Símbolo del sistema".
 
 * Asegurarse de que el servicio OpenSSH está iniciado.
@@ -183,11 +180,15 @@ Al terminar debe indicar que los servicios se han desinstalado de forma satisfac
 
 OpenSSH también incorpora un servidor FTP seguro (stfp-server.exe). Para activar el servidor FTP seguro tan solo hay que tener arrancado el servidor SSH y tener activada la siguiente línea en el fichero de configuración `C:\Program files\OpenSSH\sshd_config`
 
-`Subsystem   sftp   sftp-server.exe`
+```ini
+Subsystem   sftp   sftp-server.exe
+```
 
 Para deshabilitarlo comentamos la línea anterior poniendo una "#" (almohadilla) al principio de la línea:
 
-`# Subsystem   sftp   sftp-server.exe`
+```ini
+# Subsystem   sftp   sftp-server.exe
+```
 
 Destacar que cada vez que cambiemos algo en el fichero de configuración "sshd_config" es
 necesario reiniciar el servidor, lo que podemos hacer desde PowerShell como "Administrador":

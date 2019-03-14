@@ -9,24 +9,24 @@ podemos usar las siguientes palabras clave del DSL *teuton*.
 Éstas son las principales palabras clave del DSL, fundamentalmente para
 definir elementos que se pueden evaluar.
 
-| DSL                  | Descripción |
-| :------------------- | :---------- |
-| [group](./keyword-group-es)    | Definir un grupo de objetivos o elementos de comprobación. |
-| [target](./keyword-target-es)| Describir el objetivo que vamos a evaluar. |
-| [goto](./keyword-goto-es)    | Ejecutar un comando en las máquinas remotas o en local. |
-| [run](./run.md)    | Ejecutar un comando en la máquina local. |
-| [result](./result.md)| Contiene el resultado de la orden `goto`. |
-| [expect](./expect.md)| Evalua si el resultado obtenido coincide o no con el valor esperado. |
+| DSL                           | Descripción                                                  |
+| :---------------------------- | :----------------------------------------------------------- |
+| [group](./keyword-group-es)   | Definir un grupo de objetivos o elementos de comprobación.   |
+| [target](./keyword-target-es) | Describir el objetivo que vamos a evaluar.                   |
+| [goto](./keyword-goto-es)     | Ejecutar un comando en las máquinas remotas o en local.      |
+| [run](./run.md)               | Ejecutar un comando en la máquina local.                     |
+| [result](./result.md)         | Contiene el resultado de la orden `goto`.                    |
+| [expect](./expect.md)         | Evalua si el resultado obtenido coincide o no con el valor esperado. |
 
 # Instrucciones para ejecutar
 
 La palabras clave del DSL para iniciar la ejecución de las tareas definidas
 es `play`, y se usa de la siguiente forma:
 
-```
-    play do
-      ...
-    end
+```ruby
+play do
+	...
+end
 ```
 
 * Escribiremos esta instrucción al final de cada script, para indicar que puede

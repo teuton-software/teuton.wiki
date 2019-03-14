@@ -5,7 +5,7 @@ Para usar *Teuton* hay distintos [modos](./modes-es). Para cada modo hay dos tip
 * **Instalación de Nodo-T o nodo teutón**: Es un host que tiene instalado el software Teuton.
 * **Instalación de Nodo-S o nodo SSH**: Es un host que tiene instalado el servidor SSH.
 
-Es posible consultar los sistemas operativos donde se han probado los scripts de instalación en el siguiente [enlace](installation-tests-es).
+Para consultar los sistemas operativos donde se han probado los scripts de instalación vaya al siguiente [enlace](installation-tests-es).
 
 ## Instalación del NODO-T
 

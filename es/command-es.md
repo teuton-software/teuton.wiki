@@ -2,14 +2,11 @@
 
 ## Ejecutar un reto
 
-Para ejecutar una actividad lo haremos de cualquiera de las siguientes formas:
+Para ejecutar un reto lo haremos de cualquiera de las siguientes formas:
 
 ```bash
-./teuton docs/example/example-01.rb          # RECOMMENDED: Use this!
-
-./teuton play docs/example/example-01.rb     # Long way
-ruby teuton docs/example/example-01.rb       # Windows way
-ruby teuton play docs/example/example-01.rb  # Windows long way
+$ teuton docs/example/example-01.rb				# RECOMMENDED: Use this!
+$ teuton play docs/example/example-01.rb		# Long way
 ```
 
 ---
@@ -17,13 +14,15 @@ ruby teuton play docs/example/example-01.rb  # Windows long way
 ## Sin parámetros
 
 ```bash
-$ ./teuton
+$ teuton
 Commands:
-  teuton create PATH/TO/DIR/PROJECTNAME  # Create files for a new project
-  teuton help [COMMAND]                  # Describe available commands or one specific command
-  teuton play PATH/TO/FILE/FOO.rb        # Run activity script file
-  teuton test PATH/TO/FILE/FOO.rb        # Show laboratory script objectives on screen
-  teuton version                         # Show the program version
+  teuton [play] [--export=FORMAT] DIRECTORY  # Run challenge from directory
+  teuton create PATH/TO/DIR/PROJECT          # Create skeleton for a new project
+  teuton download                            # Download Teuton challenges fro...
+  teuton help [COMMAND]                      # Describe available commands or...
+  teuton test PATH/TO/FILE/FOO.rb            # Show laboratory script objecti...
+  teuton update                              # Update TEUTON from git repo
+  teuton version                             # Show the program version
 ```
 
 ---
@@ -31,7 +30,7 @@ Commands:
 ## Comprobar un reto sin ejecutarlo
 
 ```bash
-$ ./teuton test docs/examples/example-01.rb
+$ teuton test docs/examples/example-01.rb
 
 [INFO] ScriptPath => docs/examples/example-01.rb
 [INFO] ConfigPath => docs/examples/example-01.yaml
@@ -85,20 +84,10 @@ $ ./teuton test docs/examples/example-01.rb
 
 # Otras opciones
 
-<<<<<<< HEAD
-| Comando          | Descripción                     |
-| ---------------- | ------------------------------- |
-| ./teuton         | Muestra la ayuda del programa   |
-| ./teuton version | Muestra la versión del programa |
-| ./teuton play FILENAME | Ejecutar el reto FILEPATH |
-| ./teuton test    | Comprobar un reto |
-| ./teuton create  | Crear un esqueleto para un nuevo reto |
-=======
 | Comando                 | Descripción                     |
 | ----------------------- | ------------------------------- |
-| ./teuton                | Muestra la ayuda del programa   |
-| ./teuton version        | Muestra la versión del programa |
-| ./teuton play DIRPATH   | Ejecutar el reto DIRPATH        |
-| ./teuton test DIRPATH   | Comprobar el reto DIRPATH       |
-| ./teuton create DIRPATH | Crear un esqueleto para un nuevo reto |
->>>>>>> 3c7e2f95feeac78cf929674ba1d8cc8a855c9917
+| teuton                | Muestra la ayuda del programa   |
+| teuton version        | Muestra la versión del programa |
+| teuton play DIRPATH   | Ejecutar el reto DIRPATH        |
+| teuton test DIRPATH   | Comprobar el reto DIRPATH       |
+| teuton create DIRPATH | Crear un esqueleto para un nuevo reto |

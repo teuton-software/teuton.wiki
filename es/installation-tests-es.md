@@ -1,32 +1,28 @@
 # Pruebas de los scripts de instalación
 
-## NODO-T
+## GNU/Linux
 
-| Sistema                         | Resultado | Problema                                              |
-| ------------------------------- | --------- | ----------------------------------------------------- |
-| CentOS 7 (64 bits)              | []        |                                                       |
-| Debian 9.7.0 (64 bits)          | [X]       |                                                       |
-| Fedora 29 Workstation (64 bits) | []        |                                                       |
-| LinuxMint 18.3 (64 bits)        | [X]       |                                                       |
-| openSuse Leap 15 (64 bits)      | [X]       | El comando `teuton` no funciona para el usuario root. |
-| Ubuntu 18.04 (64 bits)          | [X]       |                                                       |
-| Windows 7 Enterprise (32 bits)  | [X]       |                                                       |
-| Windows 10 Pro (64 bits)        | [X]       |                                                       |
-| Windows Server 2012 R2          | []        |                                                       |
-| Mac OS X El Capitán (10.11.6)   | [X]       |                                                       |
+| S.O.      | Versión        | Arquitectura | Nodo-T | Nodo-S | Problemas                                             |
+| --------- | -------------- | ------------ | ------ | ------ | ----------------------------------------------------- |
+| CentOS    | 7              | x86-64       | []     | []     |                                                       |
+| Debian    | 9.7.0          | x86-64       | [X]    | []     |                                                       |
+| Fedora    | Workstation 29 | x84-64       | []     | []     |                                                       |
+| LinuxMint | 18.3           | x86-64       | [X]    | []     |                                                       |
+| openSUSE  | Leap 15        | x86-64       | [X]    | []     | El comando `teuton` no funciona para el usuario root. |
+| Ubuntu    | 18.04          | x86-64       | [X]    | [X]    |                                                       |
 
-## NODO-S
+## Windows
 
-| Sistema                         | Resultado | Problema |
-| ------------------------------- | --------- | -------- |
-| CentOS 7 (64 bits)              | []        |          |
-| Debian 9.7.0 (64 bits)          | []        |          |
-| Fedora Workstation 29 (64 bits) | []        |          |
-| LinuxMint 18.3 (64 bits)        | []        |          |
-| openSuse Leap 15 (64 bits)      | []        |          |
-| Ubuntu 18.04 (64 bits)          | [X]       |          |
-| Windows 7 Enterprise (32 bits)  | []        |          |
-| Windows 10 Pro (64 bits)        | [X]       |          |
-| Windows Server 2012 R2          | []        |          |
-| Mac OS X El Capitán (10.11.6)   | [X]       |          |
+| S.O.    | Versión        | Arquitectura | Nodo-T | Nodo-S | Problemas |
+| ------- | -------------- | ------------ | ------ | ------ | --------- |
+| Windows | 7 Enterprise   | x86          | [X]    | []     |           |
+| Windows | 10 Pro         | x86-64       | [X]    | [X]    |           |
+| Windows | Server 2012 R2 | x86-64       | []     | []     |           |
+
+## Mac OS X
+
+| S.O.     | Versión              | Arquitectura | Nodo-T | Nodo-S | Problemas |
+| -------- | -------------------- | ------------ | ------ | ------ | --------- |
+| Mac OS X | El Capitán (10.11.6) | x86-64       | [X]    | [X]    |           |
+| Mac OS X | Sierra (10.12)       | x86-64       | [X]    | []     |           |
 

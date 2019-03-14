@@ -1,4 +1,4 @@
-**Teuton (conocido como SysadminGame antes de 2019)**
+**Teuton**
 
 Contacta con nosotros:
 
