@@ -1,6 +1,7 @@
+
 # Modos de uso
 
-Hay varios modos de usar **Teuton**: Aula, Concurso y Solitario. 
+Hay varios modos de usar **Teuton**: Aula, Concurso y Solitario.
 
 Para cada modo habrá dos tipos de nodos: Nodo-T y Nodo-S.
 

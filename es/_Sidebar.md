@@ -6,4 +6,3 @@
 - [Ejemplos](examples-es)
 - [Creando la primera actividad](first-activity-es)
 - [Palabras clave del DSL](keywords-es)
-- [Proyecto: Servidor de retos](challenge-server-es)
