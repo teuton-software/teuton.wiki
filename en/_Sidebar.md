@@ -1,4 +1,4 @@
-- [Teuton](home-en)
+- [Teuton](home)
 - [Videos](videos-en)
 - [Modes of use](modes-en)
 - [Installation](installation-en)
