@@ -1,7 +1,6 @@
 - [Teuton](home)
-- [Installation](installation-en)
+- [Installation](install-index)
 - [Quick demo](quick-en)
-- [Modes of use](modes-en)
 - [Teuton main command](command-en)
 - [Examples](https://github.com/dvarrui/teuton-challenges/tree/master/docs/examples)
 - [Creating first activity](first-activity-en)
