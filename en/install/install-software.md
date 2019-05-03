@@ -27,7 +27,7 @@ curl -sL https://raw.githubusercontent.com/dvarrui/teuton/master/bin/macosx_t-no
 
 > No ejecutar como `root`.
 
-### NODO-T: Instalación en Windows
+### NODO-T: Windows installation
 
 Requerimientos:
 
@@ -101,4 +101,3 @@ Ejecutar el siguiente comando como `Administrador` desde:
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dvarrui/teuton/master/bin/windows_s-node_install.ps1'))
 ```
-
