@@ -8,30 +8,32 @@ These are the main DSL key words, usefull to define items to be evaluated.
 
 | DSL                  | Description |
 | :------------------- | :---------- |
-| [task](./task.md)    | Define a group of items to check. |
-| [target](./target.md)| Define a target. This is the item to be checked. |
-| [goto](./goto.md)    | Execute command into remote host. |
+| [group](./keyword-group-en)   | Define a group of items to check. |
+| [target](./keyword-target-en.md)| Define a target. This is the item to be checked. |
+| [goto](./keyword-goto-en.md)    | Execute command into remote host. |
 | [run](./run.md)      | Execute command into localhost. |
-| [result](./result.md)| Contain the output of previous `goto` order. |
-| [expect](./expect.md)| Check the obtained result with the expected value. |
+| [result](./keyword-result-en.md)| Contain the output of previous `goto` order. |
+| [expect](./keyword-expect-en.md)| Check the obtained result with the expected value. |
+
+---
 
 ## Execution instructions
 
-`start`is the DSL key word that starts execution of all defined tasks.
-We put this instruction at the end of every script, so it begin
-running the tests over the machines. Example:
+`play`is the DSL key word that starts execution of all defined groups of targets/goals. We put this instruction at the end of every script, so it begin running the tests over the machines. Example:
 
 * `start do ... end`
 
 ```ruby
-    start do
-      ...
-    end
+play do
+	...
+end
 ```
 
-* We write this instruction at the end of the rb script, to indicate that it's the moemnt to start the evaluation process.
-* The `task` instructions define the test we want to do, but `start` instruction is used to start execution of all the tasks/targets into every remote hosts of every case.
+* We write this instruction at the end of the rb script, to indicate that it's the moment to start the evaluation process.
+* The `group/target` instructions defines the tests we want to do, but `play` instruction is used to start execution of all the groups/targets into every remote hosts of every case.
 * If you don't write this instruccion, your tests will never be executed.
+
+---
 
 ## Report instructions
 
@@ -39,40 +41,6 @@ Other DSL key word related with reports and information.
 
 | DSL                  | Descripción |
 | :------------------- | :---------- |
-| [show](./show.md)    | Show the results on screen. |
-| [export](./export.md)| Make reports with the results of every evaluation. |
-| [send](./send.md)    | Send copy of report file to remote host. |
-
----
-
-## desc, description
-* `desc "Write text description for your action"`
-* Describe the action or the target with your own words, so every one
-could easily understand what we are trying to do.
-
-## goto, on
-* `goto :host1, :execute => "id david|wc -l"`
-* Execute the command into the specified host.
-
-## expect
-* `expect result.to_i.equal?(1)`
-* After command execution we check the obtained result with our expectations.
-
-
-## show
-* `show`, it's the same as `show :resume`
-* `show :resume`, show a resume on the screen when the script finish.
-* `show :details`, show details of every case when the script finish.
-* `show :all`, it's the same as `show :resume` and `show :details`.
-
-## export
-* `export`, it's the same as `export :all`
-* `export :all`, create ouput file with the results of every single case.
-By default use TXT format ouput.
-* `export :all, :format => :txt`, create ouput text file with the results of every single case.
-
-Other values for `:format` option are:
-* `:txt`, plain text
-* `:colored_text`, plain text with color
-* `:html`, HTML
-* `:xml`, XML
+| [show](./keyword-show-en.md)    | Show the results on screen. |
+| [export](./keyword-export-en.md)| Make reports with the results of every evaluation. |
+| [send](./keyword-send-en.md)    | Send copy of report file to remote host. |
