@@ -7,4 +7,3 @@
 - [Creating first activity](first-activity-en)
 - [DSL keywords](keywords-en)
 - [Project: Challenge Server](challenge-server-es)
-
