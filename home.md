@@ -11,7 +11,7 @@ TEUTON tests tons of goals on tons of machines.
 Execute several Test Units into several remote hosts or into localhost.
 This Test Units check if these hosts satisfied specified requirements.
 
-We use [DSL](keyword-en) (Domain Specific Language) to define our challenges (Test Units). This challenges are formed by groups of targets (goalst). These targets/goal are verified by this tool.
+We use [DSL](keyword-index) (Domain Specific Language) to define our challenges (Test Units). This challenges are formed by groups of targets (goalst). These targets/goal are verified by this tool.
 
 ---
 
