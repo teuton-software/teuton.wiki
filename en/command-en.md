@@ -1,14 +1,14 @@
-# `teuton` command
+# `teuton` commands
 
 ## Check challenge
 
 To run an activity or challenge we could use one of this options:
 
 ```bash
-$ ./teuton docs/example/example-01.rb              # RECOMMENDED: Use this!
+$ teuton docs/example/example-01.rb                # RECOMMENDED: Use this!
 
-$ ./teuton start docs/example/example-01.rb        # Long way
-CMD> ruby teuton docs/example/example-01.rb        # Windows way
+$ teuton start docs/example/example-01.rb          # Long way
+CMD> ruby teuton docs/example/example-01.rb        # Windows
 CMD> ruby teuton start docs/example/example-01.rb  # Windows long way
 ```
 
@@ -17,16 +17,15 @@ CMD> ruby teuton start docs/example/example-01.rb  # Windows long way
 ## Without params
 
 ```bash
-$ ./teuton
+$ teuton
 Commands:
-  teuton create PROJECTNAME              # Create files for a new project
-  teuton create-config-file PROJECTNAME  # Create YAML config file from script file
-  teuton help [COMMAND]                  # Describe available commands or one specific command
-  teuton lab PATH/TO/FILE/FOO.rb         # Show laboratory script objectives on screen
-  teuton start PATH/TO/FILE/FOO.rb       # Run tests from script file
-  teuton version                         # Show the program version
-
-teuton>
+ teuton [play] [--export=FORMAT] DIRECTORY  # Run challenge from directory
+ teuton create PATH/TO/DIR/PROJECT          # Create skeleton for a new project
+ teuton download                            # Download Teuton challenges from git repo
+ teuton help [COMMAND]                      # Describe available commands or one specific command
+ teuton test PATH/TO/FILE/FOO.rb            # Check challenge contents
+ teuton update                              # Update TEUTON from git repo
+ teuton version                             # Show the program version
 ```
 
 ---
@@ -34,14 +33,15 @@ teuton>
 ## Test challenge without run it
 
 ```bash
-$ ./teuton lab docs/examples/example-01.rb
+$ teuton test docs/examples/example-01.rb
+
 [INFO] ScriptPath => docs/examples/example-01.rb
 [INFO] ConfigPath => docs/examples/example-01.yaml
 [INFO] TestName   => example-01
 
-+---------------------------------------------+
-| TASK: Create user obiwan using several ways |
-+---------------------------------------------+
++-----------------------------------------------+
+| GROUPS: Create user obiwan using several ways |
++-----------------------------------------------+
 (001) target Way 1: Checking user <obiwan> using commands
       goto   localhost and {:exec=>"id obiwan| wc -l"}
       expect 1 (String)
@@ -68,7 +68,7 @@ $ ./teuton lab docs/examples/example-01.rb
 +--------------+-------+
 | DSL Stats    | Count |
 +--------------+-------+
-| Tasks        | 1     |
+| Groups       | 1     |
 | Targets      | 4     |
 | Goto         | 4     |
 |  * localhost | 4     |
@@ -78,15 +78,19 @@ $ ./teuton lab docs/examples/example-01.rb
 | Gets         | 0     |
 | Sets         | 0     |
 +--------------+-------+
-[INFO] Reading Config File content...
-teuton>
++----------------------+
+| Revising CONFIG file |
++----------------------+
 ```
 
 ---
 
 # Other options
 
-| Command          | Description                     |
-| ---------------- | ------------------------------- |
-| ./teuton         | Show help    |
-| ./teuton version | Show version |
+| Command               | Description                   |
+| --------------------- | ----------------------------- |
+| teuton                | Show help                     |
+| teuton version        | Show version                  |
+| teuton play DIRPATH   | Run challenge into DIRPATH    |
+| teuton test DIRPATH   | Check challenge into DIRPATH  |
+| teuton create DIRPATH | Create challenge skeleton     |
