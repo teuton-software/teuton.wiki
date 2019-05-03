@@ -1,5 +1,0 @@
-- [Teuton](home-es)
-- [Modos de uso](modes-es)
-- [Instalación](installation-es)
-- [Ejemplos](examples-es)
-- [Creando la primera actividad](first-activity-es)
