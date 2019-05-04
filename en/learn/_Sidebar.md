@@ -1,0 +1,5 @@
+- [Teuton](home)
+- [Menu](learn-index)
+- [Quick demo](learn-quick)
+- [Create your first challenges](learn-first)
+- [Videos](learn-videos)
