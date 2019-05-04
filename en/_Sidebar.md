@@ -1,8 +1,0 @@
-- [Teuton](home)
-- [Installation](install-index)
-- [Quick demo](quick-en)
-- [Teuton main command](command-en)
-- [Examples](https://github.com/dvarrui/teuton-challenges/tree/master/docs/examples)
-- [Creating first activity](first-activity-en)
-- [DSL keywords](keywords-en)
-- [Videos](videos-en)

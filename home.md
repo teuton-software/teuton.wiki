@@ -15,6 +15,6 @@ Software for:
 Features:
 * Execute Test Units that checks remote hosts or localhost.
 * Verify that these hosts satisfies specific requirements.
-* Use a simple [DSL](keyword-index) (Domain Specific Language) to define your challenges (Test Units).
+* Use a set of keywords (Domain Specific Language) to define your challenges (Test Units).
 * Challenges are formed by groups of targets (goals).
 * Targets/goal are verified by this tool.
