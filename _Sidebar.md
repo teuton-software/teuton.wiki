@@ -1,4 +1,4 @@
 - [Installation](install-index)
 - [Commands](command-index)
-- [Learn to create challenges](learn-index)
+- [Create challenges](learn-index)
 - [DSL keywords](keyword-index)
