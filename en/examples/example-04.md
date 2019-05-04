@@ -1,4 +1,7 @@
+# Evaluar varios casos en máquinas diferentes y devolver comentarios
+
 ## Objetivos
+
 * La máquina del profesor tiene el script que evalua el grado de cumplimiento
   de los objetivos de las diferentes máquinas de los estudiantes.
 * Usaremos el fichero de configuración para definir las diferentes máquinas remotas.

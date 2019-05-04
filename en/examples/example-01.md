@@ -1,11 +1,9 @@
-# ¿Cómo crear un *objetivo* para evaluar?
+# How to create a target to be evaluated?
 
-## Objetivos
-
-* En este ejemplo, veremos como definir un objetivo evaluable.
-* Los objetivos son cada uno de los aspectos que medimos en los trabajos realizados.
-* Cada trabajo será realizado por un alumno o varios, nosotros los llamaremos casos.
-* Cada caso tiene un parámetro con la lista de sus miembros.
+* In this example, we'll see how to define evaluable target.
+* Targets are every feature we want measure from every host.
+* Every job will be performed by one or several students. And we'll call it cases.
+* Every case has a param that indicates their members.
 
 ---
 
