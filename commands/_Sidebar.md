@@ -1,3 +1,6 @@
+
+# Commands
+
 - [Teuton](home)
 - [Menu](command-index)
 - [Play challenge or run Test Unit](command-play)
