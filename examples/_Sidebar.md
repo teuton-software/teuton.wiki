@@ -8,4 +8,4 @@
 
 ---
 
-[Teuton](home-en)
+[Teuton](home)

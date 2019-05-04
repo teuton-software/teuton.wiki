@@ -1,3 +1,6 @@
+
+# Installation
+
 - [Teuton](home)
 - [Menu](install-index)
 - [Modes of use](modes)
