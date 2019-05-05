@@ -3,6 +3,6 @@
 
 - [[Installation]]
 - [[Commands]]
-- [[Create challenges]]
+- [[Learning]]
 - [[DSL keywords]]
 - [[Challenge Server Project]]
