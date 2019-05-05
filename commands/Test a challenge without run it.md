@@ -1,5 +1,5 @@
 
-## Test challenge without run it
+## Test a challenge without run it
 
 ```bash
 $ teuton test docs/examples/example-01.rb

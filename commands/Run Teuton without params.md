@@ -1,5 +1,5 @@
 
-# Without params
+# Run Teuton without params
 
 Running `teuton` without params:
 
