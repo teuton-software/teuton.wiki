@@ -1,6 +1,3 @@
-
-# Installation
-
 First of all, you need read about [modes](modes), and the differences between T-node and S-node.
 
 There are several ways to install Teuton.

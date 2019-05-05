@@ -1,5 +1,3 @@
-# Proceso de instalación y software necesario
-
 Para usar *Teuton* hay distintos [modos](./modes-es). Para cada modo hay dos tipos de nodos o instalaciones:
 
 * **Instalación de Nodo-T o nodo teutón**: Es un host que tiene instalado el software Teuton.

@@ -1,6 +1,3 @@
-
-# Manual installation
-
 Para usar *Teuton* hay distintos [modos](./modos.md).
 Pero cada modo hay dos tipos de nodos o instalaciones. Estas son:
 
