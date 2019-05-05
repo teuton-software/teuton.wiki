@@ -1,9 +1,7 @@
-# group
-
 ```ruby
-    group "group_name" do
-      ...
-    end
+group "group_name" do
+	...
+end
 ```
 
 * Define a group of targets or goal. These are groups of objectives to be evaluated.

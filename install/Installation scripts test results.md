@@ -1,5 +1,3 @@
-# Pruebas de los scripts de instalación
-
 ## GNU/Linux
 
 | S.O.      | Versión        | Arquitectura | Nodo-T | Nodo-S | Problemas                                             |

@@ -1,9 +1,12 @@
 
-# Learn
+# Learning
 
-- [Teuton](home)
-- [Menu](learn-index)
-- [Quick demo](learn-quick)
-- [Create your first challenges](learn-first)
-- [Examples](examples-index)
-- [Videos](learn-videos)
+- [[Learning]]
+- [[Quick demo]]
+- [[Creating our first activity]]
+- [Examples](learn-examples)
+- [[Videos]]
+
+---
+
+- [[Home]]

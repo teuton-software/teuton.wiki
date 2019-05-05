@@ -1,5 +1,3 @@
-# Installation using Vagrant
-
 * First, you must have `Vagrant` installed.
 * Create directory for your vagrant project. For example, `mkdir teuton-vagrant`.
 * Move into that directory: `cd teuton-vagrant`.

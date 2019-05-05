@@ -1,9 +1,7 @@
-# show
-
 ```ruby
-    start do
-      show
-    end
+start do
+    show
+end
 ```
 
 * `show`, esto es lo mismo que `show :resume`. Es la opción por defecto.

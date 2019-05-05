@@ -1,9 +1,8 @@
-
-# play
-
-`play`is the DSL key word that starts execution of all defined groups of targets/goals. We put this instruction at the end of every script, so it begin running the tests over the machines. Example:
+`play` is the DSL keyword that starts the execution of all defined groups of targets/goals. We put this instruction at the end of every script, so it begin running the tests over the machines.
 
 * `play do ... end`
+
+Example:
 
 ```ruby
 play do

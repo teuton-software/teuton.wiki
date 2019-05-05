@@ -1,5 +1,3 @@
-# Evaluar varios casos en máquinas diferentes  
-
 ## Objetivos
 
 * La máquina del profesor tiene el script que evalua el grado de cumplimiento
@@ -14,8 +12,8 @@
 * En este ejemplo, vamos necesitar varias máquinas:
     (a) la del profesor y
     (b) varias de estudiantes para ser evaluadas.
-* Script: [example-03.rb](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-03.rb)
-* Fichero de configuración: [example-03.yaml](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-03.yaml)
+* Script: [example-03.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-03.rb)
+* Fichero de configuración: [example-03.yaml](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-03.yaml)
 * Descripción: Evalua varios casos entrando en *máquinas remotas*.
 * Requisitos: En este ejemplo se ejecutan comandos de GNU/Linux en las *máquinas remotas*.
 *localhost* puede ser cualquier otro sistema operativo.
@@ -88,7 +86,7 @@ caso.
 ## Ejecución del script
 
 Ejecutamos el script con `./project docs/examples/example-03.rb` y vemos la siguiente
-[salida por pantalla](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/03/resume.txt).
+[salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/03/resume.txt).
 
 Lo más significativo es ver en TARGETS HISTORY el resumen de todos los casos analizados
 con su evaluación final. En este ejemplo, tenemos los siguientes 3 casos con distinta
@@ -110,7 +108,7 @@ var/example-03/out/
 
 ### Informe de salida para `case-01`
 
-Veamos el [informe del caso 01](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/03/case-01.txt), consultando el fichero `var/example-03/out/case-01.txt`.
+Veamos el [informe del caso 01](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/03/case-01.txt), consultando el fichero `var/example-03/out/case-01.txt`.
 
 En este caso, se ha establecido una conexión con la máquina remota (SSH),
 pero sólo se ha cumplido satisfactoriamente 1 de los 3 objetivos previstos.
@@ -118,7 +116,7 @@ pero sólo se ha cumplido satisfactoriamente 1 de los 3 objetivos previstos.
 
 ### Informe de salida para `case-02`
 
-Veamos el [informe del caso 02](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/03/case-02.txt), consultando el fichero `var/example-03/out/case-02.txt`.
+Veamos el [informe del caso 02](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/03/case-02.txt), consultando el fichero `var/example-03/out/case-02.txt`.
 
 Se han intentadon evaluar los objetivos, y todos sin éxito, puesto que el valor
 esperado no coincide con el valor obtenido.
@@ -139,7 +137,7 @@ Algunos de los motivos por los que puede no funcionar la conexión SSH a las má
 
 ### Informe de salida para `case-03`
 
-Veamos el [informe del caso 03](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/03/case-03.txt), consultando el fichero `var/example-03/out/case-03.txt`.
+Veamos el [informe del caso 03](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/03/case-03.txt), consultando el fichero `var/example-03/out/case-03.txt`.
 
 En esta caso, podemos comprobar que todos los objetivos se han cumplido correctamente.
 

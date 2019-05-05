@@ -14,8 +14,6 @@ For example, classroom mode work like this:
 > * By now, we can use SSH and Telnet protocol.
 > * The teacher must have privilegied user/password on every remote machine.
 
----
-
 # Quick demo
 
 Every TEUTON challenge/activity consists of 2 files. Let's look at this demo:

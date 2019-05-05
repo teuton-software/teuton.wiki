@@ -1,8 +1,4 @@
-# Creating our first activity
-
 How to create our own challenge, in few steps:
-
----
 
 ## STEP 1: Create skeleton
 
@@ -34,8 +30,6 @@ This command will create:
 | foo/.gitignore  | Prevent uploading YAML files to git repository |
 | foo/assets/README.md | Statement of practice |
 
----
-
 ## STEP 2: Personalize your targets
 
 Write your own targets using the keywords: `target`, `goto` and `expect`. Let's see an example:
@@ -60,8 +54,6 @@ to check.
 into the target host.
 > * `expect result.grep("yoda").count.equal(1)`: Compare obtained result with our expectations.
 
----
-
 ## STEP 3: Personalize Configfile
 
 We need a YAML configuration file (`foo/config.yaml`) or JSON. This file contains host and user params used by our challenge (script).
@@ -82,8 +74,6 @@ We need a YAML configuration file (`foo/config.yaml`) or JSON. This file contain
 ```
 
 The above file configures 2 diferents cases with their own params. The script use this information when execute every case.
-
----
 
 ## STEP 4: run the challenge
 

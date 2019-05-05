@@ -1,10 +1,8 @@
-# send
-
 ```ruby
-    start do
-      export
-      send :copy_to => :host1
-    end
+start do
+    export
+    send :copy_to => :host1
+end
 ```
 
 * La instrucción `send` se debe ejecutar después de haber generado los informes de salida. Esto es, después de un `export`.

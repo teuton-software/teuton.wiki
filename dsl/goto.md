@@ -1,8 +1,6 @@
-# goto
-
 ```ruby
-    goto :host1, :exec => "id obiwan"
-    goto :host1, :execute => "id david"
+goto :host1, :exec => "id obiwan"
+goto :host1, :execute => "id david"
 ```
 
 > Ya sé que a los programadores no les gusta la sentencia `goto`, pero ésta

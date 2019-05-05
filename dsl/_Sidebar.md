@@ -1,15 +1,18 @@
 
 # Keywords (DSL)
 
-- [Teuton](home)
-- [Keyword index](keyword-index)
-- [group](keyword-group)
-- [target](keyword-target)
-- [goto](keyword-goto)
-- [run](keyword-run)
-- [result](keyword-result)
-- [expect](keyword-expect)
-- [play](keyword-play)
-- [show](keyword-show)
-- [export](keyword-export)
-- [send](keyword-send)
+- [[DSL keywords]]
+- [[group]]
+- [[target]]
+- [[goto]]
+- [[run]]
+- [[result]]
+- [[expect]]
+- [[play]]
+- [[show]]
+- [[export]]
+- [[send]]
+
+---
+
+- [[Home]]

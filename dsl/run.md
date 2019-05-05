@@ -1,7 +1,5 @@
-# run
-
 ```ruby
-    run "id david"
+run "id david"
 ```
 
 * This instruction execute commands on local machine and save results into `result` object.

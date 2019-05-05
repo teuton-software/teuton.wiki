@@ -1,6 +1,3 @@
-
-# Videos
-
 For now there are no English videos. We are sorry!
 But if you want to see Spanish videos, here you are:
 

@@ -1,9 +1,7 @@
-# export
-
 ```ruby
-    play do
-      export
-    end
+play do
+    export
+end
 ```
 
 * `export`, it is the same as `export :all`

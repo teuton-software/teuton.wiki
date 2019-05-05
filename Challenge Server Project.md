@@ -1,6 +1,3 @@
-
-# Project: Challenge server
-
 **Introducción**
 
 Esta idea surgió a partir de varias conversaciones con _"Sergi"_.

@@ -1,43 +1,30 @@
-# How to create a target to be evaluated?
+In this example, we'll see how to define evaluable targets. A target is a feature we want to measure or check on every host. Every job will be performed by one or several students. And we'll call it cases. Every case has an argument that indicates their members.
 
-* In this example, we'll see how to define evaluable target.
-* Targets are every feature we want measure from every host.
-* Every job will be performed by one or several students. And we'll call it cases.
-* Every case has a param that indicates their members.
+## Requirements
 
----
-
-## Requisitos
-
-* Script: [example-01.rb](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.rb)
-* Fichero de configuración: [example-01.yaml](https://raw.githubusercontent.com/dvarrui/teuton-challenges/master/docs/examples/example-01.yaml)
-* Descripción: *Comprueba si existe el usuario *obiwan* en la máquina *localhost*.*
-* Requisitos: En este ejemplo se ejecutan comandos de GNU/Linux en *localhost*.
-* SO localhost: GNU/Linux
+* Script: [example-01.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-01.rb)
+* Config file: [example-01.yaml](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-01.yaml)
+* Description: Check if user `obiwan` exists on `localhost` machine.
+* Requirements: Commands are executed on local operating system.
+* Host operating system: GNU/Linux
 
 ## Script
 
-Vemos que en el script hay las siguientes intrucciones:
-* **target**: Texto que describe el objetivo que buscamos.
-* **goto**: Moverse a la máquina *localhost*, y ejecutar el comando. Hay que hacer notar que en este caso el comando se ejecutará en *localhost*, y puesto que el comando del script es `id obiwan | wc -l`, el sistema operativo de *localhost* debe ser un GNU/Linux,
-o en su defecto otro sistema operativo que entienda el comando a ejecutar.
-* **expect**: Evalua si el resultado es igual al valor esperado.
+We can see the next commands in the script:
+* **target**: Description of the test is going to be performed.
+* **goto**: Execute a command on localhost machine. Localhost's operating system has to be GNU/Linux because the command to be executed is `id obiwan | wc -l`, or any other compatible OS.
+* **expect**: Evaluate if the result is the expected.
 
----
+## Config file
 
-## El fichero de configuración
+El fichero de configuración no establece ninguna variable global, y sólo contiene un caso. Este caso tiene los siguientes parámetros:
 
-El fichero de configuración no establece ninguna variable global, y
-sólo contiene un caso. Este caso tiene los siguientes parámetros:
+* **tt_members**: Names of the members of the group in comma separated list format.
 
-* **tt_members**: Estos son los nombres de los miembros del grupo separados por comas.
-
----
-
-## Ejecución del script
+## Execute the script
 
 Para ejecutar el script hacemos `./teuton challenges/docs/examples/example-01.rb`, y
-veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/01/resume.txt):
+veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/resume.txt):
 
 En la sección *TARGETS HISTORY* vemos el resumen de todos los casos analizados
 con su evaluación final. En este ejemplo, sólo tenemos un caso (case_01) que
@@ -47,12 +34,11 @@ de los objetivos previstos para dicho caso.
 > Cuando el valor final de la evaluación de cada caso es menor a 50% se aparecerá
 el símbolo '?'.
 
----
-
-## Informe de salida
+## Results report
 
 Para tener información más detalla y averiguar lo que ha pasado en cada caso, debemos
 consultar el informe del mismo. Los informes se graban en `var/example-01/out`.
+
 ```
 var/example-01/out/
 ├── case-01.txt
@@ -60,7 +46,7 @@ var/example-01/out/
 ```
 
 Puesto que nuestro caso es el 01, consultaremo el fichero `var/example-01/out/case-01.txt`.
-[Ver ejemplo](https://raw.githubusercontent.com/wiki/dvarrui/teuton/examples/01/case-01.txt).
+[Ver ejemplo](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/case-01.txt).
 
 Como vemos en *TARGETS HISTORY* (que es donde se registran las acciones sobre los objetivos),
 hay una acción puntuada con 0 puntos, en la que se esperaba como resultado un 1 y
@@ -83,7 +69,7 @@ todos tienen pero 1, a menos que indiquemos otro valor diferente (ya veremos un 
 * `fail_counter`: Es la cantidad de objetivos fallados.
 * `grade`: Es la puntuación final en %. En este caso 0 %.
 
-## Recordatorio
+## Summary
 
 Podemos crear tantos objetivos evaluables como queramos, usando las instrucciones
 `target`, `goto` y `expect`. Cuantas más pongamos, más exhaustiva será nuestra

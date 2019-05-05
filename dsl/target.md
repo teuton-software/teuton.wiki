@@ -1,13 +1,11 @@
-# target
-
 ```ruby
-    target "Write here target/goal description, using your own words"
+target "Write here target/goal description, using your own words"
 ```
 
 **Alias**: It's the same as
 
 ```ruby
-    goal "Write here target/goal description, using your own words"
+goal "Write here target/goal description, using your own words"
 ```
 
 * It is used to make a description from the target/goal we want evaluate. Use your own words to describe it, so everybody could understand what is going to be measured.
