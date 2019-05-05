@@ -1,6 +1,3 @@
-
-# Play a challenge or run a Unit Test
-
 To run an activity or challenge we could use one of this options:
 
 ```bash

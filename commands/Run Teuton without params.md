@@ -1,6 +1,3 @@
-
-# Run Teuton without params
-
 Running `teuton` without params:
 
 ```bash

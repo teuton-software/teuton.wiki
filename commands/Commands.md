@@ -1,5 +1,3 @@
-# Teuton commands
-
 | Command               | Description                            |
 | --------------------- | -------------------------------------- |
 | teuton                | Show help                              |

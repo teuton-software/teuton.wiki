@@ -1,6 +1,3 @@
-
-# Download challenges
-
 `teuton download` will download teuton challenges repository into your current directory. It is the same as : `git clone https://github.com/teuton-software/teuton-challenges.git`
 
 **Example:**

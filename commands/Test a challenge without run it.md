@@ -1,6 +1,3 @@
-
-## Test a challenge without run it
-
 ```bash
 $ teuton test docs/examples/example-01.rb
 [INFO] ScriptPath => docs/examples/example-01.rb

@@ -1,6 +1,3 @@
-
-# Show Teuton version
-
 ```bash
 $ teuton version                               
 teuton (version 2.0.0)
