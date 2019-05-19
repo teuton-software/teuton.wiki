@@ -1,6 +1,8 @@
 There are several **Teuton** ways of use: Classroom, Conquest and Standalone.
 
-For every mode will exists 2 types of nodes: T-Node and S-Node.
+For every mode exists 2 types of nodes: T-Node and S-Node.
+
+---
 
 ## Classroom mode
 
@@ -10,6 +12,8 @@ In this mode, a teacher use **Teuton** tool to evaluate the work done by their s
 | ----------- | ----------- |
 | T | Teacher install Teuton software into his machine, and he will connect remotely (using SSH) to every student machine. |
 | S | Every student machine. |
+
+---
 
 ## Contest mode
 
@@ -21,6 +25,8 @@ On every run, Teuton software send results to configured server. Probably used b
 | ---- | ------------------------------------------------------------ |
 | T    | Every contest install Teuton software into their machine. Teuton wll connect via SSH to the server. |
 | S    | The server used by judges to save all the reports. |
+
+---
 
 ## Standalone mode
 

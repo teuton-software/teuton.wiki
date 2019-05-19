@@ -5,4 +5,3 @@
 - [[Commands]]
 - [[Learning]]
 - [[DSL keywords]]
-- [[Challenge Server Project]]
