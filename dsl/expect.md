@@ -1,24 +1,39 @@
+
+## Use
+
+```ruby
+target 'Exist user obiwan'
+run 'cat /etc/passwd'
+expect 'root'
+```
+
+Use `expect` keyword to check command ouput (from previous execution).
+
+## Example
+
+Let's see some examples:
+
 Supose we have this
 ```ruby
 target 'Exist user obiwan'
-goto :host1, :exec => 'id obiwan'
+run 'id obiwan'
+expect 'obiwan' # Expect command ouput contains obiwan text
 ```
 
-Then, use `expect` keyword to check command ouput. Let's see some examples:
-```ruby
-expect 'obiwan' # Expect ouput contains obiwan text
-```
+## Other
 
----
+| Command                      | Description                         |
+| ---------------------------- | ----------------------------------- |
+| expect 'obiwan'              | Expect line/s with obiwan |
+| expect ['obiwan', 'kenobi' ] | Expect line/s with obiwan and kenobi|
+| expect_one 'obiwan'          | Expect one line with obiwan |
+| expect_one ['obiwan','kenobi'] | Expect one line with obiwan and kenobi |
+| expect_none 'obiwan'         | Expect no line with obiwan       |
+| expect_none ['obiwan', 'kenobi' ] | Expect no line with obiwan and kenobi |
 
-Other expect keywords:
-```ruby
-expect /Obiwan|obi-wan/ # Expect Obiwan or obi-wan
-expect_one 'obiwan'   # Expect only one line
-expect_none 'obiwan'  # Expect no line with text  
-```
+* **expect /Obiwan|obi-wan/**, Expect line/s with Obiwan or obi-wan. This example use regular expresions.
 
-> With `expect` keyword, we compare the obtained result with the expected one. This comparation process is registered into final report.
+`expect` keyword compare the obtained result with the expected one. This comparation process is registered into final report.
 
 ---
 
@@ -29,11 +44,12 @@ After every execution keyword (`goto`, or `run`), we get command outputs and sav
 For example, if we have this execution
 ```ruby
 target 'Exist user vader'
-goto :host1, :exec => 'id vader'
+run 'cat /etc/passwd'
 ```
 
 Then we check with
 ```ruby
 expect result.find("vader").count.eq(1)
 expect result.find(/Darth|darth/).find(/Vader|vader/).count.eq(1)
+expect result.not_find('#').find(/vader).count.eq(1)
 ```

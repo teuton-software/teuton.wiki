@@ -1,13 +1,22 @@
+## Use
+
 ```ruby
 play do
     export
 end
 ```
 
-* `export`, it is the same as `export :all`
-* `export :all`, create output report file for every case, with their final results. By default, it is use TXT as output format.
-* `export :format => :txt`, define TXT ouput format. Other output formats availables are: `:txt`, `:colored_text`, `:yaml` and `:json`.
+Create reports and save then into `var/CHALLENGE-NAME` folder.
 
+## Other 
+
+| Command                  | Description |
+| ------------------------ | ----------- |
+| `export`                 | Export report files using default ouput format |
+| `export :format => :txt` | Export file using TXT ouput format |
+| `export :format => :colored_text` | Export file using colored TXT ouput format |
+| `export :format => :yaml` | Export file using YAML ouput format |
+| `export :format => :json` | Export file using JSON ouput format |
 
 ## Examples
 
