@@ -1,4 +1,7 @@
-`play` is the DSL keyword that starts the execution of all defined groups of targets/goals. We put this instruction at the end of every script, so it begin running the tests over the machines.
+
+## Description
+
+DSL keyword that starts the execution of all targets/goals (defined into groups). We put this instruction at the end of every script, so it begin running the tests over the machines.
 
 * `play do ... end`
 

@@ -1,26 +1,31 @@
+
+## Description
+
+Connect to remote host and executes command. The commadn output is saved into result object.
+
+## Use
+
 ```ruby
 goto :host1, :exec => "id obiwan"
 goto :host1, :execute => "id david"
 ```
 
-> Ya sé que a los programadores no les gusta la sentencia `goto`, pero ésta
-es diferente. Piensa en ella como si hablaras en inglés, no como programador.
+> ADVISE: I know that programers dislike `goto` sentence, but this is diferent. Think of it as english speaker, not as developer.
 
-* Con esta instrucción nos conectamos con la máquina remota  identificada por `host1`,
-y de ejecutamos el comando especificado dentro de ella.
-* `host1` es una etiqueta que identifica una máquina determinada. La definición
-concreta de dicha máquina (ip, username, password, protocol) vendrá en el fichero
-de configuración que acompaña al script.
+* This example connect to remote host identified by `host1`. Then we execute the command into it and save the output commadn into result object.
+* `host1` is a lbal that identifies specific machine. Host information (ip, username, password, protocol) cames from config file.
 
-# Ejemplos
+## Examples
 
-Ejecuta el comando `id obiwan` en la máquina remota `host1`.
+Execute `id obiwan` comand into remote host `linux1`.
 ```Ruby
-  goto :host1, :exec => "id obiwan"
-  goto :host1, :execute => "id obiwan"
+  goto :linux1, :exec => "id obiwan"
+  goto :linux1, :execute => "id obiwan"
+  goto :linux1, exec: "id obiwan"
+  goto :linux1, execute: "id obiwan"
 ```
 
-Ejecuta el comando `id david` en la máquina `localhost`.
+Execute `id david` command into `localhost`.
 
 ```Ruby
   goto :localhost, :exec => "id david"

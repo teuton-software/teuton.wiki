@@ -1,3 +1,8 @@
+
+## Description
+
+Create reports and save then into `var/CHALLENGE-NAME` folder.
+
 ## Use
 
 ```ruby
@@ -6,9 +11,8 @@ play do
 end
 ```
 
-Create reports and save then into `var/CHALLENGE-NAME` folder.
 
-## Other 
+## Other
 
 | Command                  | Description |
 | ------------------------ | ----------- |

@@ -1,3 +1,10 @@
+
+## Description
+
+Groups targets/goals.
+
+## Use
+
 ```ruby
 group "group_name" do
 	...
