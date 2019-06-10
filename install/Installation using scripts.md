@@ -1,42 +1,42 @@
-Para usar *Teuton* hay distintos [Modes of use](Modes of use). Para cada modo hay dos tipos de nodos o instalaciones:
 
-* **Instalación de Nodo-T o nodo teutón**: Es un host que tiene instalado el software Teuton.
-* **Instalación de Nodo-S o nodo SSH**: Es un host que tiene instalado el servidor SSH.
+There are diferents Teuton [Modes of use](Modes of use). For every mode there are 2 node typesm and every node has their own installation script:
 
-Para consultar los sistemas operativos donde se han probado los scripts de instalación vaya al siguiente [Installation scripts test result](Installation scripts test result).
+* **T-node**: This host has installed Teuton software.
+* **S-node**: This host has installed SSH server.
+
+> Consult [Installation scripts test result](Installation scripts test result) to ensure if your favorite OS script installation has been tested.
 
 ---
 
-# Instalación del NODO-T
+# T-NODE installation
 
-## NODO-T: Instalación para GNU/Linux
+## T-NODE: GNU/Linux installation
 
-Ejecutar el siguiente comando como `root`:
+Run this command as `root` user:
 
 ```bash
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_t-node_install.sh | bash
 ```
 
-## NODO-T: Instalación para Mac OS X
+## T-NODE: Mac OS X installation
 
-Ejecutar el siguiente comando con un usuario administrador (perteneciente al grupo `admin`):
+Run this command as admin user (member of `admin` group):
 
 ```bash
 curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/macosx_t-node_install.sh | bash
 ```
 
-> No ejecutar como `root`.
+> No `root` user.
 
-## NODO-T: Windows installation
+## T-NODE: Windows installation
 
-Requerimientos:
-
+Requirements:
 * Windows 7+ / Windows Server 2003+
 * PowerShell v2+
 
-Ejecutar el siguiente comando como `Administrador` desde:
+Run this coomand as `Administrator` user:
 
-* Símbolo del sistema (CMD)
+* CMD
 
 ```
 @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_t-node_install.ps1'))" && SET "PATH=%PATH%;%PROGRAMFILES%\teuton"
@@ -50,38 +50,37 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 
 ---
 
-# Instalación del NODO-S
+# S-NODE installation
 
-Esto es, cómo instalar el servidor SSH.
+This is, SSH server installation.
 
-> El usuario del NODO-T debe conocer usuario/clave del NODO-S.
+> The user from T-NODE, must known admin password/user to stablish SSH connections to S-NODE.
 
-## NODO-S: Instalación para GNU/Linux
+## S-NODE: GNU/Linux installation
 
-Ejecutar el siguiente comando como `root`:
+Run this command as `root` user:
 
 ```bash
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_s-node_install.sh | bash
 ```
 
-## NODO-S: Instalación para Mac OS X
+## S-NODE: Mac OS X installation
 
-Ejecutar el siguiente comando como `root`:
+Run this command as `root` user:
 
 ```bash
 curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/macosx_s-node_install.sh | bash
 ```
 
-## NODO-S: Instalación en Windows
+## S-NODE: Windows installation
 
-Requerimientos:
+Requirements:
+* Windows 7+ / Windows Server 2003+
+* PowerShell v2+
 
-- Windows 7+ / Windows Server 2003+
-- PowerShell v2+
+Run this command as `Administrator` user:
 
-Ejecutar el siguiente comando como `Administrador` desde:
-
-* Símbolo del sistema (CMD)
+* CMD
 
 ```
 @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_s-node_install.ps1'))"
