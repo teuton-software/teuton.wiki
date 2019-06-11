@@ -1,3 +1,10 @@
+
+## Description
+
+`target` instruction is used to begin new target/goal definition, and sets its description.
+
+## Use
+
 ```ruby
 target "Write here your description"
 ```
