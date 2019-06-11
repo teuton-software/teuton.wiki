@@ -1,6 +1,8 @@
 
 # Keywords (DSL)
 
+Definition
+
 - [[DSL keywords]]
 - [[group]]
 - [[target]]
@@ -10,6 +12,8 @@
 - [[expect]]
 
 ---
+
+Execution
 
 - [[play]]
 - [[show]]
