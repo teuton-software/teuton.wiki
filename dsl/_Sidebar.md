@@ -1,17 +1,16 @@
 
 # Keywords (DSL)
 
+- [[DSL keywords]]
+
 Definition
 
-- [[DSL keywords]]
 - [[group]]
 - [[target]]
 - [[goto]]
 - [[run]]
 - [[result]]
 - [[expect]]
-
----
 
 Execution
 
