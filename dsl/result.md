@@ -1,34 +1,43 @@
-* Después de ejecutar un comando con `goto`, en una máquina local o remota, se
-  obtiene un resultado, que se guarda en `result`.
-* Podemos leer el contenido de `result` o modificarlo.
 
-# Ejemplos
+## Description
 
-Funciones que devuelven información:
-* `result.value`, devuelve la primera línea/valor del resultado.
-* `result.content`, devuelve todas las líneas del resultado.
-* `result.alterations`, muestra las transformaciones que se han realizado al resultado.
-* `result.debug`, muestra el contenido del objeto result en pantalla. Esta función sólo las usaremos para realizar tareas de depuración.
+`result` saves the output from previous execution.
 
-Funciones booleanas:
-* `result.eq(VALUE)`, devuelve `true` si el resultado es igual a VALUE    
-* `result.neq(VALUE)`, devuelve `true` si el resultado no es igual a VALUE
-* `result.gt(VALUE)`, devuelve `true` si el resultado es mayor que VALUE
-* `result.ge(VALUE)`, devuelve `true` si el resultado es mayor o igual que VALUE
-* `result.lt(VALUE)`, devuelve `true` si el resultado es menor que VALUE
-* `result.le(VALUE)`, devuelve `true` si el resultado es menor o igual que VALUE.
+Features:
+* After every `goto` execution, we get output and save it into `result` object.
+* Use `result` object to read or filter that output.
 
-Funciones de transformación/filtrado:
-* `result.find!(VALUE)` o `result.grep!(VALUE)`, transforma el resultado,
-de modo que sólo quedan las líneas que contengan VALUE. VALUE puede ser:.
-    * VALUE puede ser un texto. Por ejemplo, `"Hello"`, filtra el contenido con
-      las líneas que contengan dicho texto
-    * VALUE puede ser una expresión regular. Por ejemplo: `/[H|h]ello]`, filtra el contenido
-      con todas las líneas que contengan "Hello" o "hello".
-    * VALUE puede ser un array Por ejemplo: `["Hi","Hello"]`, filtra el contenido
-      con todas las líneas que contengan "Hi" o "Hello".
-* `result.not_find!(VALUE)` o `result.grep_v!(VALUE)`, transforma el resultado,
-de modo que sólo quedan las líneas que no contengan VALUE. VALUE puede ser texto,
-una expersión regular o un array.
-* `result.count!`, transforma el resultado, guardando el valor numérico del número de líneas actual.
-* `result.restore!`, vuelve a restaurar el contenido del resultado a su valor original antes de las transformaciones/filtrados.
+## Examples
+
+Information functions:
+
+| Function       | Description |
+| -------------- | --------------------------------- |
+| `result.value` | Return first output line or value |
+| `result.content` | Return all output lines         |
+| `result.alterations` | Return transformations applied to the output |
+| `result.debug` | Print the result content on screen. Usefull for debugging process |
+
+Boolean functions:
+
+| Function            | Description               |
+| ------------------- | ------------------------- |
+| `result.eq(VALUE)`  | Result equal to VALUE     |
+| `result.neq(VALUE)` | Result not equal to VALUE |
+| `result.gt(VALUE)`  | Result greater than VALUE |
+| `result.ge(VALUE)`  | Result equal or greater than VALUE |
+| `result.lt(VALUE)`  | Result lesser than VALUE  |
+| `result.le(VALUE)`  | Result equal or lesser than VALUE |
+
+Filtering functions:
+
+| Function             | VALUE type  | Description                           |
+| -------------------- | ----------- | ------------------------------------- |
+| `result.find(VALUE)` | String      | Filter lines that contains VALUE text |
+|                      | RegExp      | Filter lines that match VALUE regexp. For example `/?ello]`, filter lines with "Hello" or "hello" |
+|                      | Array       | Apply filter to every array element. For example `["Hi","Hello"]`, filter lines with "Hi" or "Hello". |
+| `result.grep(VALUE)` |             | Same as find |
+| `result.not_find(VALUE)` |         | Filter lines that not contains VALUE. VALUE may be String, Regular Expresion or an Array. |
+| `result.grep_v(VALUE)` |           | Same as not_find |
+| `result.count`       |             | Count lines from result and save this number into result object. |
+| `result.restore`     |             | Restore result data. After every filtering action result is modified, but this function restore data to their original state. |
