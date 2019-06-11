@@ -1,3 +1,10 @@
+
+## Description
+
+`send` is used to copy Teuton reports into remote machines.
+
+## Use
+
 ```ruby
 start do
     export
@@ -5,17 +12,13 @@ start do
 end
 ```
 
-* La instrucción `send` se debe ejecutar después de haber generado los informes de salida. Esto es, después de un `export`.
-* `host1`, Es la etiqueta de uno de los host que hayamos definido para los alumnos. Debe estar definido en el fichero de configuración (YAML)
-* `send :copy_to => :host1`, copia el informe de cada caso en el directorio temporal de la máquina `host1`.
+* `send` instruction must be execute after `export`. Reports must be generated before send them, of course.
+* `host1`, it' the label that identified remote host. This information must be configured into config file.
+* `send :copy_to => :host1`, copy every case resport file into temp directory on remote host `host1`.
 
-> En el futuro tendremos la opción `send :copy_via => :email`.
-De modo que se envíen copia de los informes de cada caso a todos los miembros
-del grupo, vía correo electrónico.
+## Other uses
 
-Otros parámetros de `send`:
-* `send :copy_to => :host1, :remote_dir => "/home/david"`, En este caso se copiará
-el informe en el directorio "/home/david" de cada equipo `host1`.
-* `send :copy_to => :host1, :prefix => "2016_"`, En este caso se copiará
-el informe en el directorio temporal de cada equipo `host1`, el archivo tendrá
-un nombre como `2016_case-XX.txt`.
+| Action | Description |
+| ------ | ----------- |
+| `send :copy_to => :host1, :remote_dir => "/home/david"` | Resport will be saved into "/home/david" directory into every host `host1`. |
+| `send :copy_to => :host1, :prefix => "2016_"` | Case report will be save into temp directory on every host `host1`, named as `2016_case-XX.txt`. |
