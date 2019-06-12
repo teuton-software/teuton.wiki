@@ -1,33 +1,134 @@
 
-## Description
+Every TEUTON challenge (Test Unit) consists, at least,  of 2 files.
+* Test file: RB file with test (target/goal) definitions.
+* Config file: YAML or JSON file with params configuration.
 
-Teuton has several ways of use or [modes](modes-en).
+Let's look at demo `example-01`:
 
-For example, classroom mode work like this:
-
-1. **The TEACHER defines a challenges o Test Units** for a group of machines. This consist on a list of targets/goals to be achieved, and how to verify these targets/goals.
-1. **Every STUDENT does their job to satisfied challenges targets/goals** into their own virtual or real machine.
-1. **The TEACHEREl EVALUADOR run this tool**, and the software automatically evaluates every machine, generates output reports for every student, and generates final resume report.
-
-> **NOTE**
-> * All hosts must be accesible remotely from teacher's host.
-> * By now, we can use SSH and Telnet protocol.
-> * The teacher must have privilegied user/password on every remote machine.
-
-# Quick demo
-
-Every TEUTON challenge/activity consists of 2 files. Let's look at this demo:
-
-| File                          | Description |
-| ----------------------------- | ----------- |
+| File                     | Description                   |
+| ------------------------ | ----------------------------- |
 | examples/example-01.rb   | Defines TEUTON activity (DSL) |
 | examples/example-01.yaml | Configuration file with every student machine |
 
-Run this demo with [Teuton](./docs/en/command.md) with:
-`ruby teuton examples/example-01.rb`
+## Running
 
-> **Results**
->
-> * You will see a brief *report on the screen* during execution.
-> * The extended *output files* are saved into `./var/example-01/out/` directory.
-> * There exists more activities into the `dvarrui/teuton-challenges` GitHub repository. This is a good place where save your own TEUTON challenges.
+Run this demo with `teuton` command:
+`teuton examples/example-01.rb`
+
+```
+$ teuton learn/example-01
+[INFO] ScriptPath => .../learn/example-01/start.rb
+[INFO] ConfigPath => .../learn/example-01/config.yaml
+[INFO] TestName   => example-01
+==================================
+Executing [teuton] (version 2.0.0)
+[INFO] Running in parallel (2019-06-12 08:27:54 +0100)
+..
+[INFO] Duration = 0.021560305 (2019-06-12 08:27:54 +0100)
+
+
+==================================
+INITIAL CONFIGURATIONS
++---------------+----------------------------------------+
+| tt_title      | Executing [teuton] (version 2.0.0)     |
+| tt_scriptname | .../learn/example-01/start.rb          |
+| tt_configfile | .../learn/example-01/config.yaml       |
+| tt_testname   | example-01                             |
+| tt_sequence   | false                                  |
++---------------+----------------------------------------+
+CASE RESULTS
++---------+-------------+-----------+
+| Case ID | % Completed | Members   |
+| Case_01 | 100%        | anonymous |
++---------+-------------+-----------+
+FINAL VALUES
++-------------+---------------------------+
+| start_time  | 2019-06-12 08:27:54 +0100 |
+| finish_time | 2019-06-12 08:27:54 +0100 |
+| duration    | 0.021560305               |
++-------------+---------------------------+
+```
+
+During execution, you will see a brief output on screen.
+
+## Reports
+
+Detail *output reports* are saved into `var/example-01/` directory.
+
+Directory tree:
+```
+var
+└── example-01
+    ├── case-01.txt
+    └── resume.txt
+```
+
+Resume report:
+```
+$ more var/example-01/resume.txt
+CONFIGURATIONS
++---------------+------------------------------------+
+| tt_title      | Executing [teuton] (version 2.0.0) |
+| tt_scriptname | .../learn/example-01/start.rb      |
+| tt_configfile | .../learn/example-01/config.yaml   |
+| tt_testname   | example-01                         |
+| tt_sequence   |                                    |
++---------------+------------------------------------+
+
+TEST
++---------+-------------+-----------+
+| Case ID | % Completed | Members   |
+| Case_01 | 100%        | anonymous |
++---------+-------------+-----------+
+
+RESULTS
++-------------+---------------------------+
+| start_time  | 2019-06-12 08:27:54 +0100 |
+| finish_time | 2019-06-12 08:27:54 +0100 |
+| duration    | 0.021560305               |
++-------------+---------------------------+
+```
+
+Case 01 report:
+```
+$ more var/example-01/case-01.txt
+CONFIGURATIONS
++------------+-----------+
+| tt_members | anonymous |
+| tt_skip    | false     |
++------------+-----------+
+
+TEST
+=================
+
+GROUP: example 01
+
+ 01 (1.0/1.0)
+     Description : Exist user <root>
+     Command     : id root
+     Duration    : 0.005 (local)
+     Alterations : find(root) & count
+     Expected    : Greater than 0 (String)
+     Result      : 1 (Integer)
+ 02 (1.0/1.0)
+     Description : Check root shell
+     Command     : cat /etc/passwd
+     Duration    : 0.003 (local)
+     Alterations : find(root) & find(/bin/bash) & count
+     Expected    : Greater than 0 (String)
+     Result      : 1 (Integer)
+
+RESULTS
++--------------+---------------------------+
+| case_id      | 1                         |
+| start_time_  | 2019-06-12 08:27:54 +0100 |
+| finish_time  | 2019-06-12 08:27:54 +0100 |
+| duration     | 0.008516062               |
+| unique_fault | 0                         |
+| max_weight   | 2.0                       |
+| good_weight  | 2.0                       |
+| fail_weight  | 0.0                       |
+| fail_counter | 0                         |
+| grade        | 100                       |
++--------------+---------------------------+
+```
