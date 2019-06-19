@@ -4,8 +4,7 @@ Every job will be performed by one or several students. And we'll call it cases.
 
 ## Requirements
 
-* Script: [example-01.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-01.rb)
-* Config file: [example-01.yaml](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-01.yaml)
+* Script: [example-01.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/learn/example-01/start.rb)
 * Description: Check if user `root` exists on `localhost` machine.
 * Requirements: Commands are executed on local operating system.
 * Host operating system: GNU/Linux
@@ -23,7 +22,7 @@ This example is not using config file.
 
 ## Execution
 
-To run this example we do `teuton docs/examples/example-01.rb`, y
+To run this example we do `teuton learn/example-01`, y
 veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/resume.txt):
 
 On *HISTORY* seccion we see all our cases resumed. By now we only have one case (case_01) that has final result 100%. Thats mean that all targets from challenge example-01 has been completed.
