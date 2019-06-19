@@ -1,26 +1,35 @@
-In this example, we'll see how to define targets. A target is a feature we want to measure or check on every host.
 
-Every job will be performed by one or several students. And we'll call it cases. Every case has an argument that indicates their members.
+A target is a feature you want to measure or check.
 
-## Requirements
+> This example is on GitHub repository `teuton-challenge` at `learn/learn-01-target/start.rb`.
 
-* Script: [example-01.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/learn/example-01/start.rb)
-* Description: Check if user `root` exists on `localhost` machine.
-* Requirements: Commands are executed on local operating system.
-* Host operating system: GNU/Linux
+Let's see an example:
 
-## Script
+```ruby
+group "learn-01-target" do
+  target "Exist <david> user"
+  run "id david"
+  expect "david"
 
-We can see the next commands in the script:
+end
+
+play do
+  show
+  export
+end
+```
+
+This file has two sections: group and play
+
+## Group section
+
+It's where we define targets using these words:
 * **target**: Description of the goal to be tested.
-* **run**: Execute a command on localhost machine. Localhost's operating system has to be GNU/Linux because the command to be executed is `id root`, or any other compatible OS.
-* **expect**: Evaluate if the result contains expected value.
+* **run**: Execute a command `id david` on localhost machine. * **expect**: Evaluate if the result contains expected value.
 
-## Config file
+> Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-This example is not using config file.
-
-## Execution
+## Play section
 
 To run this example we do `teuton learn/example-01`, y
 veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/resume.txt):

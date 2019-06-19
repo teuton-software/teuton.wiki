@@ -3,8 +3,10 @@
 
 - [[Learning]]
 - [[Quick demo]]
-- [[Creating our first activity]]
-- [Examples](learn-examples)
+- [[Example 01 - Target]]
+- [[Example 10 - Skeleton]]
+- [[Example 11- Create your first challenge]]
+
 - [[Videos]]
 
 ---

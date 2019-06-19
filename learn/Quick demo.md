@@ -5,18 +5,18 @@ Every TEUTON challenge (Test Unit) consists of 2 files:
 
 Let's look at demo `example-01`:
 
-| File                     | Description                   |
-| ------------------------ | ----------------------------- |
-| examples/example-01.rb   | Defines TEUTON activity (DSL) |
-| examples/example-01.yaml | Configuration file with every student machine |
+| File                              | Description                   |
+| --------------------------------- | ----------------------------- |
+| learn/learn-03-config/start.rb    | Defines TEUTON activity (DSL) |
+| learn/learn-03-config/config.yaml | Configuration file with every student machine |
 
 ## Running
 
 Run this demo with `teuton` command:
-`teuton examples/example-01.rb`
+`teuton learn/learn-03-config`
 
 ```
-$ teuton learn/example-01
+$ teuton learn/example-03
 [INFO] ScriptPath => .../learn/example-01/start.rb
 [INFO] ConfigPath => .../learn/example-01/config.yaml
 [INFO] TestName   => example-01
@@ -53,12 +53,12 @@ During execution, you will see a brief output on screen.
 
 ## Reports
 
-Detail *output reports* are saved into `var/example-01/` directory.
+Detail *output reports* are saved into `var/learn-03-config/` directory.
 
 Directory tree:
 ```
 var
-└── example-01
+└── learn-03-config
     ├── case-01.txt
     └── resume.txt
 ```

@@ -1,10 +1,8 @@
-How to create our own challenge, in few steps:
 
 ## STEP 1: Create skeleton
 
 Create skeleton for a new project: `teuton create foo`
 
-**Example**:
 ```bash
 $ teuton create foo
 
@@ -17,7 +15,7 @@ $ teuton create foo
 * Create file       => foo/assets/README.md
 ```
 
-> You can also create these files by hand.
+> It's posible to create these files by hand.
 
 This command will create:
 
@@ -35,16 +33,16 @@ This command will create:
 Write your own targets using the keywords: `target`, `goto` and `expect`. Let's see an example:
 
 ```ruby
-group "Demo" do
+group "Demo group" do
 
-	target "Checking user yoda"
+	target "<yoda> user exists"
 	goto   :host1, :exec => "id yoda"
-	expect result.grep("yoda").count.equal(1)
+	expect "yoda"
 
 end
 ```
 
-The above example checks if 'yoda' user exists, on *host1* system.
+The above example checks if exists 'yoda' user, on *host1* system.
 
 > Let's see the keywords used:
 >
@@ -52,7 +50,7 @@ The above example checks if 'yoda' user exists, on *host1* system.
 to check.
 > * `goto :host1, :exec => "id yoda"`: Execute the command
 into the target host.
-> * `expect result.grep("yoda").count.equal(1)`: Compare obtained result with our expectations.
+> * `expect "yoda"`: Compare obtained result with our expectations.
 
 ## STEP 3: Personalize Configfile
 
