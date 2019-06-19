@@ -1,5 +1,5 @@
 
-Every TEUTON challenge (Test Unit) consists, at least,  of 2 files.
+Every TEUTON challenge (Test Unit) consists of 2 files:
 * Test file: RB file with test (target/goal) definitions.
 * Config file: YAML or JSON file with params configuration.
 
