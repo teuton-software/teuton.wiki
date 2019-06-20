@@ -1,61 +1,96 @@
-## Objetivos
 
-* En este ejemplo, vamos a hacer uso del fichero de configuración.
-* Cada script (.rb) va acompañado de un fichero de configuración (.yaml).
-* El contenido del fichero de configuración tiene formato YAML.
-* Para leer el contenido del fichero de configuración desde el script,
-  usaremos la instruccion get del DSL.
+_Learn how to use config file into your tests._
 
-## Requisitos
+Tests can use params defined into config files. It's good idea save variable data separated into external config file.
 
-* Script: [example-02.rb](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-02.rb)
-* Fichero de configuración: [example-02.yaml](https://raw.githubusercontent.com/teuton-software/teuton-challenges/master/docs/examples/example-02.yaml)
-* Descripción: *Personalizar cada caso usando el fichero de configuración.*
-* Requisitos: En este ejemplo se ejecutan comandos de GNU/Linux en *localhost*.
+> This example is on GitHub repository `teuton-challenge` at `learn/learn-02-config`.
 
-## Script
+Let's see an example (`start.rb`):
 
-En el ejemplo anterior (`example-01`) vimos que tenía el objetivo de
-comprobar la existencia de un usuario concreto. Si queremos comprobar
-un nombre de usuario diferente, tendríamos que modificar el script de
-evaluación... Pero ¿y si sacamos los parámetros que pueden cambiar
-de la prueba, a un fichero de configuración externo? ¿Mejor? ¿verdad?
+```ruby
+group "learn 02 config" do
 
-En este ejemplo vamos a poner los nombres de usuarios a comprobar (objetivos)
-en el fichero de configuración, y para leer dichos valores desde el script usaremos
-la instrucción *get*.
+  target "Checking user <#{get(:username)}>"
+  run "id #{get(:username)}"
+  expect get(:username)
 
-## Fichero de configuración
+end
 
-Vemos que en el script hay una nueva instrucción:
-* **get** lee el valor del parámetro indicado, del contenido del fichero
-de configuración. Para cada caso podrá ser diferente. Las acciones de
-comprobación toman el valor configurado para cada caso del fichero
-de configuración, y de esta forma cada caso se evalúa con diferentes valores.
-* *get* intenta primero leer el valor solicitado en la configuración del caso,
-y si no lo encuentra lo intenta leer de la configuración global. De esta forma
-podemos tenemos parámetros específicos para cada caso, o comunes para todos
-ellos.
+play do
+  show
+  # export using other output formats
+  export :format => :colored_text
+end
 
-En este ejemplo no tenemos definidas variables globales de configuración.
-Para cada caso se definen los parámetros `tt_members` y `username`.
-* **username**: Este parámetro tiene diferente valor para cada caso, de modo
-que cuando se ejecuta la accción de comprobación, ésta será diferente en cada
-caso.
-* Consulta el fichero de configuración de este ejemplo.
+```
 
-> Podemos tener tantos parámetros como queramos. Eso sí, todos los casos deben
-tener los mismos parámetros, pero pueden tener valores diferentes.
+Config file (`config.yaml`):
 
-## Ejecución del script
+```yaml
+---
+:global:
+:cases:
+- :tt_members: Student-name-1
+  :username: david
+- :tt_members: Student-name-2
+  :username: fran
+```
 
-Ejecutamos el script con `./project docs/examples/example-02.rb` y vemos la
-siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/02/resume.txt).
+## Group section (Definitions)
 
-Aquí lo más importante es ver en TARGETS HISTORY el resumen de todos los casos analizados
-con su evaluación final. En este ejemplo, tenemos 2 casos:
-* case_01 con puntuación del 100% y
-* case_02 con puntuación de 0%.
+In this section we define targets using keywords: target, run, expect and get.
+
+* **get** keyword is used to read param from configuracion file. It's posible personalize tests separated for every case.
+
+> Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
+
+## Play section (Execution)
+
+Runing this example:
+
+```bash
+ $ teuton learn/learn-02-config
+[INFO] ScriptPath => learn/learn-02-config/start.rb
+[INFO] ConfigPath => learn/learn-02-config/config.yaml
+[INFO] TestName   => learn-02-config
+==================================
+Executing [teuton] (version 2.0.1)
+[INFO] Running in parallel (2019-06-20 11:20:49 +0100)
+.id: «darth-maul»: no existe ese usuario
+F
+[INFO] Duration = 0.008375141 (2019-06-20 11:20:49 +0100)
+
+
+==================================
+INITIAL CONFIGURATIONS
++---------------+------------------------------------------------------------------------------+
+| tt_title      | Executing [teuton] (version 2.0.1)                                           |
+| tt_scriptname | /home/david/proy/repos/teuton.d/challenges/learn/learn-02-config/start.rb    |
+| tt_configfile | /home/david/proy/repos/teuton.d/challenges/learn/learn-02-config/config.yaml |
+| tt_testname   | learn-02-config                                                              |
+| tt_sequence   | false                                                                        |
++---------------+------------------------------------------------------------------------------+
+CASE RESULTS
++---------+-------------+----------------+
+| Case ID | % Completed | Members        |
+| Case_01 | 100%        | Student-name-1 |
+| Case_02 |   0% ?      | Student-name-2 |
++---------+-------------+----------------+
+FINAL VALUES
++-------------+---------------------------+
+| start_time  | 2019-06-20 11:20:49 +0100 |
+| finish_time | 2019-06-20 11:20:49 +0100 |
+| duration    | 0.008375141               |
++-------------+---------------------------+
+HALL OF FAME
++-----+---+
+| 100 | * |
+| 0   | * |
++-----+---+
+
+```
+
+---
 
 ## Informes de salida
 
@@ -64,7 +99,7 @@ con cada uno para obtener las puntuaciones finales, debemos consultar
 los informes. Los informes se graban en `var/example-02/out`.
 
 ```
-var/example-02/out/
+var/learn-02-config
 ├── case-01.txt
 ├── case-02.txt
 └── resume.txt

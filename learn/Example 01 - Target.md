@@ -1,12 +1,15 @@
 
+_Learn how to create our first target._
+
 A target is a feature you want to measure or check.
 
-> This example is on GitHub repository `teuton-challenge` at `learn/learn-01-target/start.rb`.
+> This example is on GitHub repository `teuton-challenge` at `learn/learn-01-target/`.
 
 Let's see an example:
 
 ```ruby
 group "learn-01-target" do
+  
   target "Exist <david> user"
   run "id david"
   expect "david"
