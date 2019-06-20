@@ -21,7 +21,7 @@ end
 
 This file has two sections: group and play
 
-## Group section
+## Group section (Definitions)
 
 It's where we define targets using these words:
 * **target**: Description of the goal to be tested.
@@ -29,9 +29,49 @@ It's where we define targets using these words:
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-## Play section
+## Play section (Execution)
 
-To run this example we do `teuton learn/example-01`, y
+Runing this example:
+
+```bash
+ $ teuton learn/learn-01-target
+[INFO] ScriptPath => /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/start.rb
+[INFO] ConfigPath => /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/config.yaml
+[INFO] TestName   => learn-01-target
+==================================
+Executing [teuton] (version 2.0.0)
+[INFO] Running in parallel (2019-06-20 01:37:57 +0100)
+.
+[INFO] Duration = 0.013580866 (2019-06-20 01:37:58 +0100)
+
+
+==================================
+INITIAL CONFIGURATIONS
++---------------+------------------------------------------------------------------------------+
+| tt_title      | Executing [teuton] (version 2.0.0)                                           |
+| tt_scriptname | /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/start.rb    |
+| tt_configfile | /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/config.yaml |
+| tt_testname   | learn-01-target                                                              |
+| tt_sequence   | false                                                                        |
++---------------+------------------------------------------------------------------------------+
+CASE RESULTS
++---------+-------------+-----------+
+| Case ID | % Completed | Members   |
+| Case_01 | 100%        | anonymous |
++---------+-------------+-----------+
+FINAL VALUES
++-------------+---------------------------+
+| start_time  | 2019-06-20 01:37:57 +0100 |
+| finish_time | 2019-06-20 01:37:58 +0100 |
+| duration    | 0.013580866               |
++-------------+---------------------------+
+
+[1:37:58] ~/proy/repos/teuton.d/challenges master✔
+ $
+
+
+```
+ y
 veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/resume.txt):
 
 On *HISTORY* seccion we see all our cases resumed. By now we only have one case (case_01) that has final result 100%. Thats mean that all targets from challenge example-01 has been completed.
