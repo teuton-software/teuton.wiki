@@ -9,7 +9,7 @@ Let's see an example:
 
 ```ruby
 group "learn-01-target" do
-  
+
   target "Exist <david> user"
   run "id david"
   expect "david"
@@ -28,7 +28,8 @@ This file has two sections: group and play
 
 It's where we define targets using these words:
 * **target**: Description of the goal to be tested.
-* **run**: Execute a command `id david` on localhost machine. * **expect**: Evaluate if the result contains expected value.
+* **run**: Execute a command `id david` on localhost machine.
+* **expect**: Evaluate if the result contains expected value.
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
@@ -68,53 +69,52 @@ FINAL VALUES
 | finish_time | 2019-06-20 01:37:58 +0100 |
 | duration    | 0.013580866               |
 +-------------+---------------------------+
-
-[1:37:58] ~/proy/repos/teuton.d/challenges master✔
- $
-
-
 ```
- y
-veremos la siguiente [salida por pantalla](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/resume.txt):
 
-On *HISTORY* seccion we see all our cases resumed. By now we only have one case (case_01) that has final result 100%. Thats mean that all targets from challenge example-01 has been completed.
+## Output report
 
-## Results report
+Output reports are saved into `var/learn-01-target/` directory.
 
-More detail information about every case (report files) are saved into `var/example-01` directory.
-
-```
-var/example-01/
+```bash
+var/learn-01-targets
 ├── case-01.txt
 └── resume.txt
 ```
 
-Out case has ID 01, so we'll review `var/example-01/case-01.txt` [file](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/01/case-01.txt).
+Let's see `export` keyword output.
 
-## Summary
+```bash
+$ more var/learn-01-target/case-01.txt
 
-Using `target`, `run` and `expect` keywords, as many times we want into the challenges, we could check more features.
+CONFIGURATIONS
++------------+-----------+
+| tt_members | anonymous |
+| tt_skip    | false     |
++------------+-----------+
 
-The objectives always, must be into one `group "name" do ... end` block.
+TEST
+======================
 
-It's posible to write more `group` block as we need.
+GROUP: learn-01-target
 
----
-
-# Report information
-
-En la zona *FINAL VALUES* del informe podemos ver los siguientes datos:
-* El número de identificación del caso. Por si fueran más de uno facilitar su identificación.
-En nuestro caso es `1`.
-* Fecha/hora de inicio y finalización de la prueba de evaluación. Estos valores establecen
-el periodo de tiempo en el que se realiza la prueba, y por tanto el periodo de tiempo en el
-que se realiza la medición del cumplimiento de los objetivos. Es posible que el alumno
-modifique el estado de la máquina fuera de dicho intervalo temporal, en cuyo caso, dichas
-no modificaciones no serán tenidas en cuenta.
-* Duración de la prueba de evaluación para ese caso concreto.
-* `unique_fault`: En esta prueba no se usa. Lo veremos más adelante.
-* Cada objetivo tiene un peso en la fórmulara de evaluación. Realmente para calcular
-la nota final se usa una media ponderada de todos los objetivos. Por defecto
-todos tienen pero 1, a menos que indiquemos otro valor diferente (ya veremos un ejemplo).
-* `fail_counter`: Es la cantidad de objetivos fallados.
-* `grade`: Es la puntuación final en %. En este caso 0 %.
+  01 (1.0/1.0)
+  		Description : Exist <david> user
+  		Command     : id david
+  		Duration    : 0.004 (local)
+  		Alterations : find(david) & count
+  		Expected    : Greater than 0 (String)
+  		Result      : 1 (Integer)
+RESULTS
++--------------+---------------------------+
+| case_id      | 1                         |
+| start_time_  | 2019-06-20 12:27:50 +0100 |
+| finish_time  | 2019-06-20 12:27:50 +0100 |
+| duration     | 0.004641837               |
+| unique_fault | 0                         |
+| max_weight   | 1.0                       |
+| good_weight  | 1.0                       |
+| fail_weight  | 0.0                       |
+| fail_counter | 0                         |
+| grade        | 100                       |
++--------------+---------------------------+
+```

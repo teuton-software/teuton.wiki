@@ -15,13 +15,6 @@ group "learn 02 config" do
   expect get(:username)
 
 end
-
-play do
-  show
-  # export using other output formats
-  export :format => :colored_text
-end
-
 ```
 
 Config file (`config.yaml`):
@@ -46,7 +39,16 @@ In this section we define targets using keywords: target, run, expect and get.
 
 ## Play section (Execution)
 
-Runing this example:
+```ruby
+play do
+  show
+  # export using other output formats
+  export :format => :colored_text
+end
+
+```
+
+Runing this example and see `show` keyword output:
 
 ```bash
  $ teuton learn/learn-02-config
@@ -65,9 +67,9 @@ F
 INITIAL CONFIGURATIONS
 +---------------+------------------------------------------------------------------------------+
 | tt_title      | Executing [teuton] (version 2.0.1)                                           |
-| tt_scriptname | /home/david/proy/repos/teuton.d/challenges/learn/learn-02-config/start.rb    |
-| tt_configfile | /home/david/proy/repos/teuton.d/challenges/learn/learn-02-config/config.yaml |
-| tt_testname   | learn-02-config                                                              |
+| tt_scriptname | learn/learn-02-config/start.rb    |
+| tt_configfile | learn/learn-02-config/config.yaml |
+| tt_testname   | learn-02-config                                              |
 | tt_sequence   | false                                                                        |
 +---------------+------------------------------------------------------------------------------+
 CASE RESULTS
@@ -89,14 +91,11 @@ HALL OF FAME
 +-----+---+
 
 ```
-
 ---
 
-## Informes de salida
+## Output reports
 
-Para tener más información sobre cada caso, y averiguar lo que ha pasado
-con cada uno para obtener las puntuaciones finales, debemos consultar
-los informes. Los informes se graban en `var/example-02/out`.
+Output reports are saved into `var/learn-02-config/` directory.
 
 ```
 var/learn-02-config
@@ -105,29 +104,40 @@ var/learn-02-config
 └── resume.txt
 ```
 
-### Informe de salida para `case-01`
+Let's see `export` keyword output.
 
-Veamos el informe del caso 01, consultando el fichero `var/example-02/out/case-01.txt`.
-[Consultar fichero](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/02/case-01.txt).
+```
+$ more var/learn-02-config/case-01.txt
 
-### Informe de salida para `case-02`
-Ahora vemos el informe del caso 02, consultando el fichero `var/example-02/out/case-02.txt`.
-[Consultar fichero](https://raw.githubusercontent.com/wiki/teuton-software/teuton/examples/02/case-02.txt).
+CONFIGURATIONS
++------------+----------------+
+| tt_members | Student-name-1 |
+| username   | root           |
+| tt_skip    | false          |
++------------+----------------+
 
-## Recordatorio
+TEST
+======================
+GROUP: learn 02 config
+ 01 (1.0/1.0)
+     Description : Checking user <root>
+     Command     : id root
+     Duration    : 0.003 (local)
+     Alterations : find(root) & count
+     Expected    : Greater than 0 (String)
+     Result      : 1 (Integer)
 
-Dentro del fichero de configuración, podemos crear todas los parámetros/valor
-que necesitamos para nuestro script/actividad.
-
-Si las definimos en la zona `global` serán accesibles para todos los casos, y
-si las definimos dentro de cada caso, sólo serán accesibles para dicho
-caso particular.
-
-Tener en cuenta que podemos usar los nombres que queramos para nuestras variables
-de configuración, pero evitar que comiencen por `tt_`. Este prefijo está reservado
-para variables de configuración específicas de la aplicación *SyadminGame*.
-
-Algunos ejemplos son:
-* `tt_members`: Que guarda una lista con los nombres de los miembros del grupo de trabajo.
-* `tt_skip`: Toma los valores true/false. Y define si debemos procesar/evaluar este caso o no.
-Por defecto, toma el valor `True`, y no es necesario especificarlo.
+RESULTS
++--------------+---------------------------+
+| case_id      | 1                         |
+| start_time_  | 2019-06-20 12:29:41 +0100 |
+| finish_time  | 2019-06-20 12:29:42 +0100 |
+| duration     | 0.003650038               |
+| unique_fault | 0                         |
+| max_weight   | 1.0                       |
+| good_weight  | 1.0                       |
+| fail_weight  | 0.0                       |
+| fail_counter | 0                         |
+| grade        | 100                       |
++--------------+---------------------------+
+```
