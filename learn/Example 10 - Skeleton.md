@@ -1,7 +1,8 @@
 
 Create skeleton for a new project: `teuton create foo`
 
-**Example**:
+## Execution
+
 ```bash
 $ teuton create foo
 
@@ -13,6 +14,8 @@ $ teuton create foo
 * Create file       => foo/.gitignore
 * Create file       => foo/assets/README.md
 ```
+
+## Skeleton
 
 This command will create:
 

@@ -1,23 +1,10 @@
 
-_Learn how to use config file into your tests._
-
+Learn how to use config file into your tests.
 Tests can use params defined into config files. It's good idea save variable data separated into external config file.
 
 > This example is on GitHub repository `teuton-challenge` at `learn/learn-02-config`.
 
-Let's see an example (`start.rb`):
-
-```ruby
-group "learn 02 config" do
-
-  target "Checking user <#{get(:username)}>"
-  run "id #{get(:username)}"
-  expect get(:username)
-
-end
-```
-
-Config file (`config.yaml`):
+## Config file (`config.yaml`)
 
 ```yaml
 ---
@@ -29,7 +16,17 @@ Config file (`config.yaml`):
   :username: fran
 ```
 
-## Group section (Definitions)
+## Definitions (`start.rb`)
+
+```ruby
+group "learn 02 config" do
+
+  target "Checking user <#{get(:username)}>"
+  run "id #{get(:username)}"
+  expect get(:username)
+
+end
+```
 
 In this section we define targets using keywords: target, run, expect and get.
 
@@ -37,7 +34,7 @@ In this section we define targets using keywords: target, run, expect and get.
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-## Play section (Execution)
+## Execution
 
 ```ruby
 play do
@@ -93,7 +90,7 @@ HALL OF FAME
 ```
 ---
 
-## Output reports
+## Results
 
 Output reports are saved into `var/learn-02-config/` directory.
 

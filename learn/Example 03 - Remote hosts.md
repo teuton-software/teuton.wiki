@@ -1,3 +1,16 @@
+
+Learn how to:
+* Check a group of remote hosts.
+* Export reports using other output formats.
+* Checking remote machine (host1) with Windows OS.
+
+> This example is on GitHub repository `teuton-challenge` at `learn/learn-03-remote-hosts`.
+
+## Config file (`config.yaml`)
+
+```yaml
+```
+
 ## Objetivos
 
 * La máquina del profesor tiene el script que evalua el grado de cumplimiento

@@ -1,11 +1,10 @@
 
-_Learn how to create our first target._
-
+Let's learn how to create our first target.
 A target is a feature you want to measure or check.
 
 > This example is on GitHub repository `teuton-challenge` at `learn/learn-01-target/`.
 
-Let's see an example:
+## Definitions (Group section)
 
 ```ruby
 group "learn-01-target" do
@@ -15,16 +14,7 @@ group "learn-01-target" do
   expect "david"
 
 end
-
-play do
-  show
-  export
-end
 ```
-
-This file has two sections: group and play
-
-## Group section (Definitions)
 
 It's where we define targets using these words:
 * **target**: Description of the goal to be tested.
@@ -33,7 +23,14 @@ It's where we define targets using these words:
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-## Play section (Execution)
+## Execution (Play section)
+
+```ruby
+play do
+  show
+  export
+end
+```
 
 Runing this example:
 
@@ -71,7 +68,7 @@ FINAL VALUES
 +-------------+---------------------------+
 ```
 
-## Output report
+## Results
 
 Output reports are saved into `var/learn-01-target/` directory.
 
