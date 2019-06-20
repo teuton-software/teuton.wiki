@@ -4,6 +4,7 @@
 - [[Learning]]
 - [[Quick demo]]
 - [[Example 01 - Target]]
+- [[Example 02 - Config file]]
 - [[Example 10 - Skeleton]]
 - [[Example 11- Create your first challenge]]
 

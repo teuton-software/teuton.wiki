@@ -1,4 +1,12 @@
 
+Steps:
+1. Create skeleton
+2. Personalize targets
+3. Personalize configuration file
+4. Run the challenge
+
+---
+
 ## STEP 1: Create skeleton
 
 Create skeleton for a new project: `teuton create foo`
@@ -28,16 +36,18 @@ This command will create:
 | foo/.gitignore  | Prevent uploading YAML files to git repository |
 | foo/assets/README.md | Statement of practice |
 
-## STEP 2: Personalize your targets
+---
+
+## STEP 2: Personalize targets
 
 Write your own targets using the keywords: `target`, `goto` and `expect`. Let's see an example:
 
 ```ruby
 group "Demo group" do
 
-	target "<yoda> user exists"
-	goto   :host1, :exec => "id yoda"
-	expect "yoda"
+	target "Exist </home/david> directory"
+	goto   :host1, :exec => "file /home/david"
+	expect ["/home/david", "directory"]
 
 end
 ```
@@ -46,15 +56,17 @@ The above example checks if exists 'yoda' user, on *host1* system.
 
 > Let's see the keywords used:
 >
-> * `target "Checking user <yoda>"`, Describe the target with our words, so every one could easily understand what we are trying
+> * `target "Exist </home/david> directory"`, Describe the target with our words, so every one could easily understand what we are trying
 to check.
-> * `goto :host1, :exec => "id yoda"`: Execute the command
-into the target host.
-> * `expect "yoda"`: Compare obtained result with our expectations.
+> * `goto :host1, :exec => "file /home/david"`: Execute the command
+into the remote machine (host1).
+> * `expect ["/home/david", "directory"]`: Compare command ouput with our expectations.
+
+---
 
 ## STEP 3: Personalize Configfile
 
-We need a YAML configuration file (`foo/config.yaml`) or JSON. This file contains host and user params used by our challenge (script).
+Use a YAML file (`foo/config.yaml`) or JSON for your own configurations. In this example, the file contains params used by our challenge (script).
 
 **Example**:
 
@@ -63,15 +75,17 @@ We need a YAML configuration file (`foo/config.yaml`) or JSON. This file contain
 :global:
  :host1_username: root
 :cases:
-- :tt_members: Student 01
+- :tt_members: Student 01 name or alias
  	:host1_ip: 1.1.1.1
  	:host1_password: root-password-student-01
-- :tt_members: Student 02
+- :tt_members: Student 02 name or alias
  	:host1_ip: 2.2.2.2
  	:host1_password: root-password-student-02
 ```
 
-The above file configures 2 diferents cases with their own params. The script use this information when execute every case.
+> The above file configures 2 diferents cases with their own params. The script use this information when execute every case.
+
+---
 
 ## STEP 4: run the challenge
 
@@ -80,5 +94,3 @@ Now we only have to run the challenge:
 ```bash
 $ teuton foo
 ```
-
-_That's all!_
