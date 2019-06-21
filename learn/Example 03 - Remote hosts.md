@@ -16,15 +16,15 @@ Learn how to:
 :cases:
 - :tt_members: Darth Maul
   :host1_ip: 192.168.1.201
-  :host1_hostname: sith.starwars
+  :host1_hostname: siths
   :username: maul
 - :tt_members: R2D2
   :host1_ip: 192.168.1.202
-  :host1_hostname: robot.starwars
+  :host1_hostname: robots
   :username: r2d2
 - :tt_members: Obiwan Kenobi
   :host1_ip: 192.168.1.203
-  :host1_hostname: jedi.starwars
+  :host1_hostname: jedis
   :username: obiwan
 ```
 
