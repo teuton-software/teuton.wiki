@@ -6,8 +6,8 @@ Connect to remote host and executes command. The commadn output is saved into re
 ## Use
 
 ```ruby
-goto :host1, :exec => "id obiwan"
-goto :host1, :execute => "id david"
+goto :host1, :exec => "id fran"
+goto :host1, :execute => "id fran"
 ```
 
 > ADVISE: I know that programers dislike `goto` sentence, but this is diferent. Think of it as english speaker, not as developer.

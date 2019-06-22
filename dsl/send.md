@@ -20,5 +20,5 @@ end
 
 | Action | Description |
 | ------ | ----------- |
-| `send :copy_to => :host1, :remote_dir => "/home/david"` | Resport will be saved into "/home/david" directory into every host `host1`. |
+| `send :copy_to => :host1, :remote_dir => "/home/david"` | Reports will be saved into "/home/david" directory in remote machine `host1`. |
 | `send :copy_to => :host1, :prefix => "2016_"` | Case report will be save into temp directory on every host `host1`, named as `2016_case-XX.txt`. |

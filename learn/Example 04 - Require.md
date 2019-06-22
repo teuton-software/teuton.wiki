@@ -67,7 +67,7 @@ group "Network configuracion" do
   expect_one get(:host1_hostname)
 
   target "DNS Server OK"
-  goto   :host1, :exec => "nslookup www.google.es"
+  goto   :host1, :exec => "nslookup www.nba.es"
   expect "Nombre:"
 
 end

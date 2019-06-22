@@ -38,7 +38,7 @@ expect 'obiwan' # Expect previous command output contains obiwan text
 
 ---
 
-## Expert uses
+## Expert mode
 
 After every execution keyword (`goto`, or `run`), we get command outputs and save it into `result` object. So we can ask to `result` to create more complex evaluations.
 
