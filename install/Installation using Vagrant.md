@@ -5,8 +5,8 @@
 
 | Vagrantfile        | URL |
 | ------------------ | ----|
-| T-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/bin/vagrant.d/t-node-opensuse/Vagrantfile |
-| S-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/bin/vagrant.d/s-node-opensuse/Vagrantfile |
+| T-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/t-node-opensuse/Vagrantfile |
+| S-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/s-node-opensuse/Vagrantfile |
 * Run `vagrant up` to build your installed Virtual Machine.
 * And that's all folk!
 
