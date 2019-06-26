@@ -7,7 +7,9 @@
 | ------------------ | ----|
 | T-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/t-node-opensuse/Vagrantfile |
 | S-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/s-node-opensuse/Vagrantfile |
-* Run `vagrant up` to build your installed Virtual Machine.
-* And that's all folk!
 
-> Notice: If you plan to build T-node and S-node VMs, then you need to use separated directories for every Vagranfile.
+* Run `vagrant up` to run the Virtual Machine.
+
+**Notice:** If you plan to build T-node and S-node VMs, then you need to use separated directories for every Vagranfile.
+
+> There are more Vagrant boxes at https://app.vagrantup.com/boxes/
