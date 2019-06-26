@@ -12,4 +12,4 @@
 
 **Notice:** If you plan to build T-node and S-node VMs, then you need to use separated directories for every Vagranfile.
 
-> There are more Vagrant boxes at https://app.vagrantup.com/boxes/
+> There are more Vagrant boxes at https://vagrantcloud.com/ or https://app.vagrantup.com/boxes/
