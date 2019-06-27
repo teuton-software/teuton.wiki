@@ -5,8 +5,8 @@
 
 | Vagrantfile        | URL |
 | ------------------ | ----|
-| T-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/t-node/opensuse/Vagrantfile |
-| S-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/teuton/master/vagrant/s-node/opensuse/Vagrantfile |
+| T-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/vagrant/master/t-node/opensuse/Vagrantfile |
+| S-Node OpenSUSE VM | https://raw.githubusercontent.com/teuton-software/vagrant/master/s-node/opensuse/Vagrantfile |
 
 * Run `vagrant up` to run the Virtual Machine.
 
