@@ -4,7 +4,7 @@ There are diferents Teuton [Modes of use](Modes of use). For every mode there ar
 * **T-node**: This host has installed Teuton software.
 * **S-node**: This host has installed SSH server.
 
-> Consult [Installation scripts test result](Installation scripts test result) to ensure if your favorite OS script installation has been tested.
+> Consult [Installation scripts test results](Installation scripts test results) to ensure if your favorite OS script installation has been tested.
 
 ---
 
