@@ -3,8 +3,7 @@
 
 `result` saves the output from previous execution.
 
-Features:
-* After every `goto` execution, we get output and save it into `result` object.
+* After every execution (For example, `goto :host1, :exec => "whoami"`), Teuton gets output and saves it into `result` object.
 * Use `result` object to read or filter that output.
 
 ## Examples
@@ -41,3 +40,25 @@ Filtering functions:
 | `result.grep_v(VALUE)` |           | Same as not_find |
 | `result.count`       |             | Count lines from result and save this number into result object. |
 | `result.restore`     |             | Restore result data. After every filtering action result is modified, but this function restore data to their original state. |
+
+## Expert use
+
+It's posible contenate a sequence of several results orders. Examples:
+
+Supose we execute this:
+```
+goto :host1, :exec => "cat /etc/passwd"
+```
+And then we could do:
+* Get all lines that dosn't contain "nologin" and contain "/bin/bash"
+```
+result.grep_v("nologin").grep("/bin/bash")
+```
+* Count all lines that dosn't contain "nologin" and contain "/bin/bash"
+```
+result.grep_v("nologin").grep("/bin/bash").count
+```
+* Return true if the number when count all lines that dosn't contain "nologin" and contain "/bin/bash" is greater than 0
+```
+result.grep_v("nologin").grep("/bin/bash").count.gt 0
+```
