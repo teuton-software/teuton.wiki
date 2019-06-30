@@ -8,15 +8,6 @@
 
 ## Examples
 
-Information functions:
-
-| Function       | Description |
-| -------------- | --------------------------------- |
-| `result.value` | Return first output line or value |
-| `result.content` | Return all output lines         |
-| `result.alterations` | Return transformations applied to the output |
-| `result.debug` | Print the result content on screen. Usefull for debugging process |
-
 Boolean functions:
 
 | Function            | Description               |
@@ -40,6 +31,15 @@ Filtering functions:
 | `result.grep_v(VALUE)` |           | Same as not_find |
 | `result.count`       |             | Count lines from result and save this number into result object. |
 | `result.restore`     |             | Restore result data. After every filtering action result is modified, but this function restore data to their original state. |
+
+Information functions:
+
+| Function             | Description |
+| -------------------- | --------------------------------- |
+| `result.value`       | Return first output line or value |
+| `result.content`     | Return all output lines         |
+| `result.alterations` | Return transformations applied to the output |
+| `result.debug`       | Print the result content on screen. Usefull for debugging process |
 
 ## Expert use
 
