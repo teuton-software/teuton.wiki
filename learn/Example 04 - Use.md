@@ -3,14 +3,14 @@ Learn how to:
 * Organize huge amount of groups/targets into several files.
 * Checking machine (host1) with Windows OS.
 
-> This example is on GitHub repository `teuton-challenge` at `learn/learn-04-require`.
+> This example is on GitHub repository `teuton-challenge` at `learn/learn-04-use`.
 
 ## Tree directory
 
 This example has more files:
 
 ```bash
-$ tree learn/learn-04-require
+$ tree learn/learn-04-use
 learn/learn-04-require
 ├── config.yaml
 ├── network.rb
@@ -28,8 +28,8 @@ Previous `start.rb` file is splited in: start.rb, users.rb and network.rb.
 Let's see current `start.rb` file:
 
 ```ruby
-require_relative 'users'
-require_relative 'network'
+use 'users'
+use 'network'
 
 play do
   show
@@ -37,7 +37,7 @@ play do
 end
 ```
 
-* `require_relative`, indicates external rb file that will be imported into main rb file. It's a good idea to organize when the number of groups/targets is high.
+* `use`, indicates external rb file that will be included/imported into main rb file. It's a good idea to organize project files, when the number of groups/targets is high.
 
 ## Definitions (user section)
 
