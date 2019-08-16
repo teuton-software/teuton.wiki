@@ -1,6 +1,7 @@
 # Teuton
 
-Test your infraestructure as code.
+_Create Unit Test for your infrastructure.
+Test your infrastructure as code._
 
 ![logo](images/logo.png)
 
