@@ -3,7 +3,7 @@
 
 Create reports and save then into `var/CHALLENGE-NAME` folder.
 
-## Use
+## Usage
 
 ```ruby
 play do

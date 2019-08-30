@@ -3,7 +3,7 @@
 
 `target` instruction is used to begin new target/goal definition, and sets its description.
 
-## Use
+## Usage
 
 ```ruby
 target "Write here your description"
@@ -14,10 +14,10 @@ target "Write here your description"
 
 ## Alias
 
-It's the same as
+`goal` keyword is an alias of `target`. So it's the same:
 
 ```ruby
-target "Write here your description", :weight => 1.0
+target "Write here your description"
 ```
 
 or

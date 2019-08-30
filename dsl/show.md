@@ -3,7 +3,7 @@
 
 When tests ends, `show` instruction shows on screen information about final results.
 
-## Use
+## Usage
 
 ```ruby
 start do

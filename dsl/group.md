@@ -3,7 +3,7 @@
 
 Groups targets/goals.
 
-## Use
+## Usage
 
 ```ruby
 group "group_name" do

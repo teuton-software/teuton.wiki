@@ -3,7 +3,7 @@
 
 Compare the obtained result with the expected one. This comparation process is registered into final report.
 
-## Use
+## Usage
 
 ```ruby
 target 'Exist user obiwan'

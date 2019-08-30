@@ -3,7 +3,7 @@
 
 `send` is used to copy Teuton reports into remote machines.
 
-## Use
+## Usage
 
 ```ruby
 start do

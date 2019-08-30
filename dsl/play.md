@@ -3,7 +3,7 @@
 
 DSL keyword that starts the execution of all targets/goals (defined into groups). We put this instruction at the end of every script, so it begin running the tests over the machines.
 
-## Use
+## Usage
 
 ```ruby
 play do

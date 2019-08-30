@@ -7,7 +7,7 @@ Execute command on localhost and save output into result object.
 
 > Then, why have another instruction? Because there are people who like doing this way.
 
-## Use
+## Usage
 
 ```ruby
 run "id david"

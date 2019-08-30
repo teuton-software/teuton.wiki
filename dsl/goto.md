@@ -3,7 +3,7 @@
 
 Connect to remote host and executes command. The commadn output is saved into result object.
 
-## Use
+## Usage
 
 ```ruby
 goto :host1, :exec => "id fran"
