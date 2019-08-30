@@ -34,3 +34,19 @@ DSL key word related with reports and information.
 | :------ | :---------------------------------------- |
 | [[get]] | Read param value from configuration file. |
 | [[set]] | Set new param value for running configuration. |
+
+---
+
+## Ruby language
+
+It is possible to use ruby language programming structures, in the definition of challenges (iterators, arrays, etc.). Very useful when we have repetitive lines.
+
+Example, how to create 4 target evaluation using an Array:
+```ruby
+users = ['Obiwan', 'Yoda', 'Maul', 'Vader']
+users.each do |user|
+  target "Exist user #{user}"
+  goto :host1, :exec => "id #{user}"
+  expect_one user
+end
+```
