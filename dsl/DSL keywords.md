@@ -28,7 +28,7 @@ DSL key word related with reports and information.
 
 ---
 
-## Settings
+## Setting instructions
 
 | DSL     | Descripción |
 | :------ | :---------------------------------------- |
