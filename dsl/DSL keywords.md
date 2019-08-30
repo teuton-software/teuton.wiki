@@ -1,6 +1,6 @@
 To define and run our activity test we use the next DSL key words:
 
-## Define instructions
+## Definition instructions
 
 These are the main DSL key words, usefull to define items to be evaluated.
 
@@ -17,13 +17,20 @@ These are the main DSL key words, usefull to define items to be evaluated.
 
 ## Execution instructions
 
-
 DSL key word related with reports and information.
 
-| DSL                     | Descripción |
-| :---------------------- | :---------- |
-| [[play]]  | Run the challenge. |
-| [[show]]  | Show the results on screen. |
+| DSL        | Descripción                              |
+| :--------- | :--------------------------------------- |
+| [[play]]   | Run the challenge.                       |
+| [[show]]   | Show the results on screen.              |
 | [[export]] | Make reports with the results of every evaluation. |
-| [[send]]  | Send copy of report file to remote host. |
+| [[send]]   | Send copy of report file to remote host. |
 
+---
+
+## Settings
+
+| DSL     | Descripción |
+| :------ | :---------------------------------------- |
+| [[get]] | Read param value from configuration file. |
+| [[set]] | Set new param value for running configuration. |

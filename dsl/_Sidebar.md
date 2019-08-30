@@ -20,6 +20,11 @@ Execution
 - [[export]]
 - [[send]]
 
+Settings
+
+- [[get]]
+- [[set]]
+
 ---
 
 - [[Home]]
