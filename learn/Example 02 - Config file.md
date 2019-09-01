@@ -21,7 +21,7 @@ Tests can use params defined into config files. It's good idea save variable dat
 ```ruby
 group "learn 02 config" do
 
-  target "Checking user <#{get(:username)}>"
+  target "Create user " + get(:username)
   run "id #{get(:username)}"
   expect get(:username)
 
