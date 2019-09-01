@@ -22,7 +22,7 @@ Tests can use params defined into config files. It's good idea save variable dat
 group "learn 02 config" do
 
   target "Create user " + get(:username)
-  run "id #{get(:username)}"
+  run "id " + get(:username)
   expect get(:username)
 
 end
