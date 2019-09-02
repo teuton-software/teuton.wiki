@@ -29,15 +29,8 @@ Documentation
 
 ## Section C
 
-Add new features to DSL
-* `feedback or advise "Some usefull information"` provide this information when studends demand help.
-* `export :format=>:html, :prefix => IAN`
-* `export :format=>:xml, :prefix => IAN`
-* `export :format=>:csv, :prefix => IAN`
 * `goto :host1, :puppet => "Puppet instructions"`
 * `goto :host1, :chef => "Chef instructions"`
-* `expect result.well_done?`
-* `information { author: "AUTHOR", version: "VERSION", url: "URL" }`
 * `result.test("...")`
 * `send :email_to => :members_emails`
 
@@ -51,16 +44,3 @@ Gamification
 Create 2 evaluation modes:
 1. Evaluate targets (current mode): `start :score=>:targets do ...`
 1. Evaluate task: `start :score=>:tasks do ...`
-
-Installation process
-* Use Bundler to install gems instead of rake.
-* It will be usefull use sysadming-game as gem? And install it with `gem install teuton`.
-* Vagrant: test how to use vagrant machines as case hosts.
-
-Reports
-* Create reports with stat information: the worst target/task/case,
-  the best target/task/case, the slowest target/task/case, the
-  the fastest target/task/case, etc.
-* Output format CSV, HTML, XML.
-* Related targets: group of targets that always have the same state
-  in every case.
