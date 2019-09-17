@@ -3,6 +3,9 @@
 
 `send` is used to copy Teuton reports into remote machines.
 
+> On Teuton version 2.0.x, `send` only works when remote OS type is UNIX base, like GNU/Linux, MACOS, BSD, etc.
+
+
 ## Usage
 
 ```ruby
