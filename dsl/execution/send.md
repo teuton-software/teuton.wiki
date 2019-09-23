@@ -27,19 +27,6 @@ end
 > * By default, `send` only works when remote OS type is UNIX base, like GNU/Linux, MACOS, BSD, etc.
 > * For Windows OS we must specified `:remote_dir`. Example: `send :copy_to => :host1, :remote_dir => "C:\\"`. This example will copy files on directory c:\ of host1 machine.
 
-
-## Examples
-
-Example: send copy to Windows user default directory:
-
-![](images/send-remote-dir-dot1.jpg)
-
-![](images/send-remote-dir-dot2.jpg)
-
-Example: send copy to Windows user Desktop directory:
-
-![](images/send-remote-dir-desktop1.jpg)
-
 ## How to send several output files
 
 If you export several files using differents output formats, you will use several `export` orders. Then when invoke `send` order, this will send the last exported file.
