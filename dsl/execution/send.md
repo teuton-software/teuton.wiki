@@ -27,14 +27,39 @@ end
 | `send :copy_to => :host1, :remote_dir => "/home/david"` | Reports will be saved into "/home/david" directory in remote machine `host1`. |
 | `send :copy_to => :host1, :prefix => "samba_"` | Case report will be save into temp directory on every host `host1`, named as `samba_case-XX.txt`. |
 
-## FAQ
+## Examples
 
-If you want export files using several output formats, you will use several `export` orders. Then when invoke `send` order, this will send the last exported file.
+Example: send copy to Windows user default directory:
+
+![](images/send-remote-dir-dot1.jpg)
+
+![](images/send-remote-dir-dot2.jpg)
+
+Example: send copy to Windows user Desktop directory:
+
+![](images/send-remote-dir-desktop1.jpg)
+
+## How to send several output files
+
+If you export several files using differents output formats, you will use several `export` orders. Then when invoke `send` order, this will send the last exported file.
 
 In this example we export json and txt files, but only send txt to remote hosts:
 ```ruby
 start do
   export :format => :json
+  export :format => :txt
+
+  send :copy_to => :host1
+end
+```
+
+If you want to send every exported output file, then do like this:
+
+```ruby
+start do
+  export :format => :json
+  send :copy_to => :host1
+
   export :format => :txt
   send :copy_to => :host1
 end
