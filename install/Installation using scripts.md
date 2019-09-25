@@ -34,15 +34,7 @@ Requirements:
 * Windows 7+ / Windows Server 2003+
 * PowerShell v2+
 
-Run this coomand as `Administrator` user:
-
-* CMD
-
-```
-@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_t-node_install.ps1'))" && SET "PATH=%PATH%;%PROGRAMFILES%\teuton"
-```
-
-* PowerShell (PS)
+Run this command on **PowerShell (PS)** as `Administrator` user:
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_t-node_install.ps1'))
@@ -54,7 +46,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 
 This is, SSH server installation.
 
-> The user from T-NODE, must known admin password/user to stablish SSH connections to S-NODE.
+> The user from T-NODE have to know admin password/user to establish SSH connections to S-NODE.
 
 ## S-NODE: GNU/Linux installation
 
@@ -78,15 +70,7 @@ Requirements:
 * Windows 7+ / Windows Server 2003+
 * PowerShell v2+
 
-Run this command as `Administrator` user:
-
-* CMD
-
-```
-@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_s-node_install.ps1'))"
-```
-
-* PowerShell (PS)
+Run this command on **PowerShell (PS)** as `Administrator` user:
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_s-node_install.ps1'))
