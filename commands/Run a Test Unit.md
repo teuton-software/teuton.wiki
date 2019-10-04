@@ -42,16 +42,16 @@ $ teuton learn/learn-01-target
 [INFO] ScriptPath => /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/start.rb
 [INFO] ConfigPath => /home/david/proy/repos/teuton.d/challenges/learn/learn-01-target/config.yaml
 [INFO] TestName   => learn-01-target
+
 ==================================
 Executing [teuton] (version 2.1.0)
 [INFO] Running in parallel (2019-10-04 23:44:19 +0100)
 Starting case <anonymous>
 * Processing <learn-01-target> .
 
-
-
 [INFO] Duration = 0.006568696 (2019-10-04 23:44:19 +0100)
 ==================================
+
 INITIAL CONFIGURATIONS
 +---------------+-------------------------------------------------------+
 | tt_title      | Executing [teuton] (version 2.1.0)                    |
