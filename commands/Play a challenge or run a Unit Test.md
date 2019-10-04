@@ -7,19 +7,16 @@ This command executes challenge (Test Unit) from specified directory. By default
 
 Run `teuton help play` to see help.
 
-## Usage
-
 Usage:
 * teuton [play] [OPTIONS] DIRECTORY
 
 Options:
-* [--export=EXPORT]  
-* [--cname=CNAME]    
-* [--cpath=CPATH]    
-* [--case=CASE]      
+* [--export=EXPORT], select output format.
+* [--cname=CNAME], select other config file name.
+* [--cpath=CPATH], select absolute path to config file.    
+* [--case=CASE], select cases to be tested.      
 
-
-
+## Usage
 
 | ID | Command              | Descriptiont |
 | -- | -------------------- | ------------ |
