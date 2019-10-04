@@ -1,22 +1,25 @@
-# Teuton
 
-_Create Unit Test for your infrastructure.
-Test your infrastructure as code._
+_Create Unit Test for your machines.
+Test your infraestructure as code._
 
-![logo](images/logo.png)
+![logo](./images/logo.png)
 
 ```
 TEUTON are test units for machines (everything).
 TEUTON tests tons of goals on tons of machines.
 ```
 
-Software to:
-* Write test units for machines (and everything).
-* Check a group of real/virtual machines to meet a list of targets/goals.
+Useful for:
+* Sysadmin teachers to evaluate students remote machines.
+* Sysadmin students to evaluate their learning process as a game.
+* Professional sysadmin to monitor remote machines.
+
+Allow us:
+* Write test units for real or virtual machines.
+* Check that requirements are met on remote machines.
 
 Features:
-* Execute Unit Tests to check remote hosts or localhost.
-* Verify that a group of hosts satisfies specific requirements.
-* Set of keywords (Domain Specific Language) to define your Test Units (challenges).
-* Challenges are formed by groups of targets (goals).
-* Targets/goals are verified by this tool.
+* [Free Software License](LICENSE).
+* Multiplatform [installation](https://github.com/teuton-software/teuton/wiki/Installation).
+* Use SSH or Telent protocol to connect to remote machines.
+* Developed using the ruby language.
