@@ -26,10 +26,10 @@ Options:
 | 04 | ruby teuton play foo | Same as 02 on WIndows OS |
 | 05 | teuton . | Run ./start.rb with ./config.yaml file |
 | 06 | teuton play --export=json foo | Run foo/start.rb and force json format during exporting. Others output formats availables are: txt, colored_text, json, yaml |
-| 07 | teuton play --cname=demo foo | Run foo/start.rb with foo/demo.yaml config file |
-| 08 | teuton foo/demo7.rb | Run foo/demo7.rb with foo/demo7.yaml config file |
+| 07 | teuton play --cname=class foo | Run foo/start.rb with foo/class.yaml config file |
+| 08 | teuton foo/demo42.rb | Run foo/demo42.rb with foo/demo42.yaml config file |
 | 08 | teuton play --cpath=current/class.yaml foo | Run foo/start.rb with current/class.yaml config file |
-| 10 | teuton play --case=6,16 | Run foo/start.rb with foo/config.yaml config file but only for id cases 6 and 16 |
+| 10 | teuton play --case=6,16 foo | Run foo/start.rb with foo/config.yaml config file but only for id cases 6 and 16 |
 
 ---
 
