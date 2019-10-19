@@ -23,7 +23,7 @@ It's where we define targets using these words:
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-## Execution (Play section)
+## Main execution block (Play section)
 
 ```ruby
 play do

@@ -34,7 +34,7 @@ In this section we define targets using keywords: target, run, expect and get.
 
 > Localhost's OS must be GNU/Linux (any other compatible OS) because the command used is `id david`.
 
-## Execution
+## Main execution block
 
 ```ruby
 play do
@@ -138,3 +138,31 @@ RESULTS
 | grade        | 100                       |
 +--------------+---------------------------+
 ```
+
+---
+
+## Using other config files
+
+**Default names:**:
+By default, when you run `teuton play foo`, this will search for:
+* `foo/start.rb` test file and
+* `foo/config.yaml` config file.
+
+**Using cname param:**
+But it's posible run `teuton play --cname=rock foo`, and this will search for:
+* `foo/start.rb` test file and
+* `foo/rock.yaml` config file.
+
+`cname` param searchs YAML config file into the same project folder.
+
+**Using cpath param:**
+An also, it's posible run `teuton play --cpath=/home/david/startwars.yaml foo`, and this will search for:
+* `foo/start.rb` test file and
+* `/home/david/starwars.yaml` config file.
+
+`cpath` param use YAML config file, from the specified path.
+
+**Using diferent main rb name:**
+When you run `teuton play foo/mazingerz.rb`, this will search for:
+* `foo/mazingerz.rb` test file and
+* `foo/mazingerz.yaml` config file.
