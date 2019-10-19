@@ -1,7 +1,7 @@
 
 Learn how to:
 * Organize huge amount of groups/targets into several files.
-* Checking machine (host1) with Windows OS.
+* Checking Windows OS infrastructure (host1).
 
 > This example is on GitHub repository `teuton-challenge` at `learn/learn-04-use`.
 
