@@ -30,8 +30,6 @@ Skipping case <Darth Maul>
 [INFO] Duration = 10.184    (2019-11-06 17:35:57 +0000)
 ==================================
 
-...
-
 CASE RESULTS
 +---------+---------------+-------+-------+
 | CASE ID | MEMBERS       | GRADE | STATE |
@@ -40,8 +38,12 @@ CASE RESULTS
 | case_03 | Obiwan Kenobi | 0.0   | ?     |
 +---------+---------------+-------+-------+
 
-...
-
+CONN ERRORS
++---------+---------------+-------+------------------+
+| CASE ID | MEMBERS       | HOST  | ERROR            |
+| case_02 | R2D2          | host1 | host_unreachable |
+| case_03 | Obiwan Kenobi | host1 | host_unreachable |
++---------+---------------+-------+------------------+
 ```
 
 * Case is every remote host.
@@ -55,16 +57,12 @@ CASE RESULTS
 ```bash
 var
 └── learn-03-remote-hosts
-    ├── case-02.json
     ├── case-02.txt
-    ├── case-03.json
     ├── case-03.txt
-    ├── moodle.csv
-    ├── resume.json
     └── resume.txt
 ```
 * Only "case-02" and "case-03" has been tested.
-* There are TXT and JSON output reports.
+* There are TXT output reports got every tested case.
 * "resume" report is a resumed list final results. Let's see our example:
 
 ```
