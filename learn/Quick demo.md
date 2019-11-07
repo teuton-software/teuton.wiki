@@ -1,19 +1,16 @@
 
-Every TEUTON challenge (Test Unit) consists of 2 files:
-* Test unit file: RB file with test (targets) definitions.
-* Config file: YAML or JSON file with configuration params.
-
+Every TEUTON challenge (Test Unit) consists of 2 files.
 Let's look at demo `learn/learn-03-remote-hosts`:
 
-| File                                    | Description                   |
-| --------------------------------------- | ----------------------------- |
-| learn/learn-03-remote-hosts/start.rb    | Defines TEUTON activity (DSL) |
-| learn/learn-03-remote-hosts/config.yaml | Configuration file with every student machine |
+| File        | Description                   |
+| ----------- | ----------------------------- |
+| start.rb    | Defines TEUTON activity (DSL) |
+| config.yaml | Configuration file with every student machine |
 
 ## Running
 
 * Run this demo with `teuton` command: `teuton learn/learn-03-remote-hosts`.
-* During execution, you will see a brief output on screen.
+* During execution, progress is showed on screen.
 
 ```
 $ teuton learn/learn-03-remote-hosts
@@ -46,12 +43,12 @@ CONN ERRORS
 +---------+---------------+-------+------------------+
 ```
 
-* Case is every remote host.
+* Case is every remote host (or group of hosts) been tested.
 * "case-01" has been configured "skip=true", so it hasn't been tested.
 
 ## Reports
 
-* Detail output reports are saved into `var/learn-03-remote-hosts/` directory.
+* Detail reports are saved into `var/learn-03-remote-hosts/` output directory.
 * Take a look at directory tree:
 
 ```bash
@@ -61,12 +58,15 @@ var
     ├── case-03.txt
     └── resume.txt
 ```
+
 * Only "case-02" and "case-03" has been tested.
-* There are TXT output reports got every tested case.
-* "resume" report is a resumed list final results. Let's see our example:
+* There are TXT output reports for every tested case.
+* "resume" report is a resumed list with final results. 
+* Let's see our example:
 
 ```
 $ more var/learn-03-remote-hosts/resume.txt
+
 CONFIGURATION
 +----------------+-------------------------------------------------------+
 | tt_title       | Executing [teuton] (version 2.1.0)                    |
@@ -101,10 +101,12 @@ RESULTS
 +-------------+---------------------------+
 ```
 
-* Let's see case-02 report to know more details about his test process:
+* Our hosts are down, so it's not posible stablish connection.
+* Let's see case-02 report to read details about test process:
 
 ```
 $ more var/learn-03-remote-hosts/case-02.txt
+
 CONFIGURATION
 +----------------+-----------------------+
 | host1_hostname | robots                |
@@ -160,3 +162,6 @@ RESULTS
 | grade        | 0                         |
 +--------------+---------------------------+
 ```
+
+* Final grade is 0, because tests hasn't been verified.
+
