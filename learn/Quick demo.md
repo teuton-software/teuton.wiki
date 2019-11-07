@@ -30,16 +30,7 @@ Skipping case <Darth Maul>
 [INFO] Duration = 10.184    (2019-11-06 17:35:57 +0000)
 ==================================
 
-INITIAL CONFIGURATIONS
-+----------------+-------------------------------------------------------+
-| tt_title       | Executing [teuton] (version 2.1.0)                    |
-| tt_scriptname  | ...euton.d/units/learn/learn-03-remote-hosts/start.rb |
-| tt_configfile  | ...on.d/units/learn/learn-03-remote-hosts/config.yaml |
-| host1_username | root                                                  |
-| host1_password | profesor                                              |
-| tt_testname    | learn-03-remote-hosts                                 |
-| tt_sequence    | false                                                 |
-+----------------+-------------------------------------------------------+
+...
 
 CASE RESULTS
 +---------+---------------+-------+-------+
@@ -49,28 +40,17 @@ CASE RESULTS
 | case_03 | Obiwan Kenobi | 0.0   | ?     |
 +---------+---------------+-------+-------+
 
-CONN ERRORS
-+---------+---------------+-------+------------------+
-| CASE ID | MEMBERS       | HOST  | ERROR            |
-| case_02 | R2D2          | host1 | host_unreachable |
-| case_03 | Obiwan Kenobi | host1 | host_unreachable |
-+---------+---------------+-------+------------------+
+...
 
-FINAL VALUES
-+-------------+---------------------------+
-| start_time  | 2019-11-06 17:35:46 +0000 |
-| finish_time | 2019-11-06 17:35:57 +0000 |
-| duration    | 10.183650893              |
-+-------------+---------------------------+
-
-[INFO] Sending files...{:copy_to=>:host1}
 ```
-* Case-01 has been configured to skipped, so it hasn't been tested.
+
+* Case is every remote host.
+* "case-01" has been configured "skip=true", so it hasn't been tested.
 
 ## Reports
 
-* Detail *output reports* are saved into `var/learn-03-remote-hosts/` directory.
-* Take a look at our output directory tree:
+* Detail output reports are saved into `var/learn-03-remote-hosts/` directory.
+* Take a look at directory tree:
 
 ```bash
 var
@@ -83,8 +63,9 @@ var
     ├── resume.json
     └── resume.txt
 ```
-* Only case-02 and case-03 has been tested. And there are TXT and JSON reports for them.
-* Resume report is a resumed list of final results. Let's see our example:
+* Only "case-02" and "case-03" has been tested.
+* There are TXT and JSON output reports.
+* "resume" report is a resumed list final results. Let's see our example:
 
 ```
 $ more var/learn-03-remote-hosts/resume.txt
