@@ -12,7 +12,7 @@ $ teuton create foo
 * Create file       => foo/start.rb
 * Create file       => foo/config.yaml
 * Create file       => foo/.gitignore
-* Create file       => foo/assets/README.md
+* Create file       => foo/README.md
 ```
 
 ## Skeleton
@@ -22,8 +22,8 @@ This command will create:
 | File/Directory  | Description    |
 | --------------- | -------------- |
 | foo             | Base directory |
-| foo/assets      | Base directory for assest (images and text files) |
+| foo/assets      | Base directory for other resources (images and text files) |
 | foo/start.rb    | Main Script    |
 | foo/config.yaml | YAML configuration file |
 | foo/.gitignore  | Prevent uploading YAML files to git repository |
-| foo/assets/README.md | Statement of practice |
+| foo/README.md   | Statement of our practice |
