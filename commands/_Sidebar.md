@@ -1,6 +1,7 @@
 
 # Commands
 
+- [[Create skeleton project]]
 - [[Run a Test Unit]]
 - [[Run Teuton without params]]
 - [[Revise challenge without run it]]
