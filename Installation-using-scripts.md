@@ -8,7 +8,7 @@ There are different Teuton [Modes of use](#Modes of use). For every mode there a
 
 # T-NODE installation
 
-## GNU/Linux installation
+## GNU/Linux
 
 Run this command as `root` user:
 
@@ -16,7 +16,7 @@ Run this command as `root` user:
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_t-node_install.sh | bash
 ```
 
-## Mac OS X installation
+## Mac OS X
 
 Run this command as admin user (member of `admin` group):
 
@@ -26,7 +26,7 @@ curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/mac
 
 > No `root` user.
 
-## Windows installation
+## Windows
 
 Requirements:
 - Windows 7+ / Windows Server 2003+
@@ -44,7 +44,7 @@ This is, SSH server installation.
 
 > The user from T-NODE have to know admin password/user to establish SSH connections to S-NODE.
 
-## GNU/Linux installation
+## GNU/Linux
 
 Run this command as `root` user:
 
@@ -52,7 +52,7 @@ Run this command as `root` user:
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_s-node_install.sh | bash
 ```
 
-## Mac OS X installation
+## Mac OS X
 
 Run this command as `root` user:
 
@@ -60,7 +60,7 @@ Run this command as `root` user:
 curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/macosx_s-node_install.sh | bash
 ```
 
-## Windows installation
+## Windows
 
 Requirements:
 * Windows 7+ / Windows Server 2003+
