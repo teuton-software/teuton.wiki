@@ -3,7 +3,7 @@
 | O.S.      | Version        | Arch   | T-node | S-node |
 | --------- | -------------- | ------ | ------ | ------ |
 | CentOS    | 7              | x86-64 | [?]    | [?]    |
-| Debian    | 9.7.0          | x86-64 | [X]    | [?]    |
+| Debian    | 9.7.0          | x86-64 | :white_square_button:    | [?]    |
 | Fedora    | Workstation 29 | x84-64 | [?]    | [?]    |
 | LinuxMint | 18.3           | x86-64 | [X]    | [?]    |
 | openSUSE  | Leap 15        | x86-64 | [X]    | [X]    |
