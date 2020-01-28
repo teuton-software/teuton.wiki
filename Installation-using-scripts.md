@@ -1,16 +1,14 @@
 
-There are different Teuton [Modes of use](Modes of use). For every mode there are 2 node types and every node has their own installation script:
+There are different Teuton [Modes of use](#Modes of use). For every mode there are 2 node types and every node has their own installation script:
 
-* **T-node**: This host has installed Teuton software.
-* **S-node**: This host has installed SSH server.
+- **T-node**: This host has installed Teuton software.
+- **S-node**: This host has installed SSH server.
 
 > Consult [[Installation scripts test results]] to ensure if your favorite OS script installation has been tested.
 
----
-
 # T-NODE installation
 
-## T-NODE: GNU/Linux installation
+## GNU/Linux installation
 
 Run this command as `root` user:
 
@@ -18,7 +16,7 @@ Run this command as `root` user:
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_t-node_install.sh | bash
 ```
 
-## T-NODE: Mac OS X installation
+## Mac OS X installation
 
 Run this command as admin user (member of `admin` group):
 
@@ -28,11 +26,11 @@ curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/mac
 
 > No `root` user.
 
-## T-NODE: Windows installation
+## Windows installation
 
 Requirements:
-* Windows 7+ / Windows Server 2003+
-* PowerShell v2+
+- Windows 7+ / Windows Server 2003+
+- PowerShell v2+
 
 Run this command on **PowerShell (PS)** as `Administrator` user:
 
@@ -40,15 +38,13 @@ Run this command on **PowerShell (PS)** as `Administrator` user:
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/teuton-software/teuton/master/bin/windows_t-node_install.ps1'))
 ```
 
----
-
 # S-NODE installation
 
 This is, SSH server installation.
 
 > The user from T-NODE have to know admin password/user to establish SSH connections to S-NODE.
 
-## S-NODE: GNU/Linux installation
+## GNU/Linux installation
 
 Run this command as `root` user:
 
@@ -56,7 +52,7 @@ Run this command as `root` user:
 wget -qO- https://raw.githubusercontent.com/teuton-software/teuton/master/bin/linux_s-node_install.sh | bash
 ```
 
-## S-NODE: Mac OS X installation
+## Mac OS X installation
 
 Run this command as `root` user:
 
@@ -64,7 +60,7 @@ Run this command as `root` user:
 curl -sL https://raw.githubusercontent.com/teuton-software/teuton/master/bin/macosx_s-node_install.sh | bash
 ```
 
-## S-NODE: Windows installation
+## Windows installation
 
 Requirements:
 * Windows 7+ / Windows Server 2003+
