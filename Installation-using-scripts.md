@@ -1,10 +1,10 @@
 
-Teuton has different [modes of use](Modes-of-use). For each mode there are two types of node, which has its own installation script:
+Teuton has different [[Modes of use]]. For each mode there are two types of node, which has its own installation script:
 
 - **T-node**: This host has installed Teuton.
 - **S-node**: This host has installed SSH server.
 
-> Consult [[Installation scripts test results]] to ensure if your favorite OS script installation has been tested.
+> See [[Installation scripts test results]] to ensure if your favorite OS script installation has been tested.
 
 # T-NODE installation
 
