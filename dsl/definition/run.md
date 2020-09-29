@@ -10,7 +10,7 @@ Execute command on localhost and save output into result object.
 ## Usage
 
 ```ruby
-run "id david"
+run "COMMAND"
 ```
 
 ## Example
